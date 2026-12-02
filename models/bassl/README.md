@@ -86,5 +86,13 @@ python tools/eval_sbs.py --pred-dir preds/bassl --prob-dir probs/bassl --gt reco
 
 ## Checkpoint
 
-_Download link to be added._ Verify the file against the `sha256` in `sbs_bassl.json`.
+Both files are attached to the [v1.0 release](https://github.com/ManshikaBissessur/Scene-by-Scene/releases/tag/v1.0):
+
+```bash
+BASE=https://github.com/ManshikaBissessur/Scene-by-Scene/releases/download/v1.0
+wget $BASE/sbs_bassl.safetensors $BASE/sbs_bassl.json
+```
+
+`predict.py` expects `sbs_bassl.json` next to `sbs_bassl.safetensors`. Verify the
+download against the `sha256` in `sbs_bassl.json`.
 The checkpoint is released under CC BY-NC 4.0; `trn.py` under the Apache License 2.0.
