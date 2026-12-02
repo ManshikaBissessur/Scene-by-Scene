@@ -1,0 +1,461 @@
+imdb_id	title	split	fps	nb_frames	duration_s	n_shots	last_shot_end_frame	shot_frames	shot_detector
+tt0022958	Grand Hotel (1932)	val	24000/1001	162121	6761.803	371	162120	our_mp4	pyscenedetect_luma
+tt0027996	Mr. Deeds Goes to Town (1936)	train	24000/1001	166296	6935.936	732	166295	our_mp4	pyscenedetect_luma
+tt0029162	Lost Horizon (1937)	train	24000/1001	191607	7991.648	869	191606	our_mp4	pyscenedetect_luma
+tt0031725	Ninotchka (1939)	val	24/1	159155	6632.511	348	159154	our_mp4	pyscenedetect_luma
+tt0032599	His Girl Friday (1940)	train	24000/1001	132553	5528.565	338	132552	our_mp4	pyscenedetect_luma
+tt0033467	Citizen Kane (1941)	train	24000/1001	171760	7163.839	388	171759	our_mp4	pyscenedetect_luma
+tt0033891	Meet John Doe (1941)	val	24000/1001	176892	7377.870	660	176891	our_mp4	pyscenedetect_luma
+tt0036613	Arsenic and Old Lace (1944)	train	25/1	169833	6793.320	829	169832	our_mp4	pyscenedetect_luma
+tt0037343	Tall in the Saddle (1944)	test_imsdb	1199/50	125475	5232.490	876	125474	our_mp4	pyscenedetect_luma
+tt0038650	It's a Wonderful Life (1946)	train	24000/1001	187873	7835.872	951	187872	our_mp4	movienet_tools_hsv
+tt0040613	Mr. Blandings Builds His Dream House (1948)	train	24000/1001	135314	5643.721	586	135313	our_mp4	pyscenedetect_luma
+tt0042192	All About Eve (1950)	train	24000/1001	198928	8296.955	808	198927	our_mp4	pyscenedetect_luma
+tt0044079	Strangers on a Train (1951)	train	24000/1001	145027	6048.960	825	145026	our_mp4	pyscenedetect_luma
+tt0045793	From Here to Eternity (1953)	test_imsdb	24000/1001	169872	7085.087	726	169871	our_mp4	pyscenedetect_luma
+tt0047396	Rear Window (1954)	train	24000/1001	161904	6752.746	793	161753	our_mp4	movienet_318
+tt0047849	Bad Day at Black Rock (1955)	train	24000/1001	117338	4894.016	472	117337	our_mp4	movienet_tools_hsv
+tt0049470	The Man Who Knew Too Much (1956)	train	24000/1001	173064	7218.219	1017	173063	our_mp4	movienet_tools_hsv
+tt0049730	The Searchers (1956)	train	24000/1001	170901	7127.996	654	170898	our_mp4	movienet_318
+tt0051036	Sweet Smell of Success (1957)	train	24000/1001	139066	5800.214	537	139065	our_mp4	pyscenedetect_luma
+tt0052357	Vertigo (1958)	test_human	24000/1001	184795	7707.627	1101	184794	our_mp4	movienet_318
+tt0054167	Peeping Tom (1960)	train	24/1	146387	6099.520	671	146386	our_mp4	movienet_tools_hsv
+tt0054215	Psycho (1960)	train	24000/1001	156588	6531.179	843	156587	our_mp4	pyscenedetect_luma
+tt0056923	Charade (1963)	train	24000/1001	163430	6816.395	1236	163427	our_mp4	movienet_318
+tt0061722	The Graduate (1967)	val	24000/1001	152564	6363.200	449	152525	our_mp4	movienet_318
+tt0063426	Petulia (1968)	test_imsdb	2997/125	150694	6285.202	978	150693	our_mp4	movienet_tools_hsv
+tt0063442	Planet of the Apes (1968)	test_human	24000/1001	161188	6722.966	1144	161187	our_mp4	movienet_318
+tt0064665	Midnight Cowboy (1969)	train	24000/1001	163009	6798.837	1194	163008	our_mp4	movienet_tools_hsv
+tt0065724	Five Easy Pieces (1970)	train	24000/1001	141562	5904.352	837	141561	our_mp4	movienet_318
+tt0066249	The Private Life of Sherlock Holmes (1970)	train	24000/1001	180478	7528.064	397	180477	our_mp4	movienet_tools_hsv
+tt0067128	Get Carter (1971)	test_imsdb	24000/1001	160702	6702.696	739	160701	our_mp4	movienet_tools_hsv
+tt0069762	Badlands (1973)	train	24000/1001	135178	5638.080	690	135177	our_mp4	movienet_tools_hsv
+tt0069945	Dark Star (1974)	train	24/1	119472	4978.005	787	119471	our_mp4	movienet_tools_hsv
+tt0070735	The Sting (1973)	train	24000/1001	185979	7756.874	1079	185978	our_mp4	movienet_318
+tt0070849	Last Tango in Paris (1972)	val	24000/1001	186457	7776.831	692	186456	our_mp4	movienet_tools_hsv
+tt0071315	Chinatown (1974)	train	24000/1001	187650	7826.731	529	187649	our_mp4	movienet_318
+tt0072251	The Taking of Pelham One Two Three (1974)	train	24000/1001	150156	6262.762	1386	150155	our_mp4	movienet_tools_hsv
+tt0073629	The Rocky Horror Picture Show (1975)	train	24000/1001	144060	6008.597	1145	144059	our_mp4	movienet_tools_hsv
+tt0075686	Annie Hall (1977)	train	24000/1001	134353	5603.723	389	134352	our_mp4	movienet_tools_hsv
+tt0076759	Star Wars: Episode IV	val	24000/1001	179454	7484.811	2210	179453	our_mp4	movienet_318
+tt0078788	Apocalypse Now (1979)	test_human	19061/795	282196	11769.917	1589	282195	our_mp4	movienet_318
+tt0079945	Star Trek: The Motion Picture (1979)	train	24000/1001	189895	7920.329	1482	189894	our_mp4	movienet_tools_hsv
+tt0080684	Star Wars: Episode V	val	24000/1001	183215	7641.717	1770	183214	our_mp4	movienet_318
+tt0081283	Ordinary People (1980)	val	24000/1001	178810	7457.867	1102	178809	our_mp4	movienet_tools_hsv
+tt0081505	The Shining (1980)	train				682	206818	movienet_copy	movienet_318
+tt0082010	An American Werewolf in London (1981)	test_imsdb	24000/1001	139928	5836.212	1025	139927	our_mp4	movienet_tools_hsv
+tt0082089	Body Heat (1981)	test_human	13978/583	162862	6792.800	607	162861	our_mp4	movienet_318
+tt0082340	Escape from New York (1981)	test_imsdb	24/1	142465	5936.128	796	142464	our_mp4	movienet_tools_hsv
+tt0082348	Excalibur (1981)	train	24000/1001	202525	8447.104	1325	202524	our_mp4	movienet_tools_hsv
+tt0083511	48 Hrs. (1982)	val	24000/1001	138984	5796.874	1299	138983	our_mp4	movienet_tools_hsv
+tt0083833	Diner (1982)	val	24000/1001	158129	6597.632	814	158128	our_mp4	movienet_tools_hsv
+tt0083987	Gandhi (1982)	train	24000/1001	275112	11474.588	1849	275111	our_mp4	movienet_318
+tt0084726	Star Trek II: The Wrath of Khan (1982)	train	24000/1001	162601	6781.818	1022	162600	our_mp4	movienet_318
+tt0084855	The Verdict (1982)	test_imsdb	24000/1001	185544	7738.731	664	185543	our_mp4	movienet_tools_hsv
+tt0086190	Star Wars: Episode VI	test_human	24000/1001	193903	8087.380	2178	193902	our_mp4	movienet_318
+tt0086510	Under Fire (1983)	train	24000/1001	184440	7692.779	1612	184439	our_mp4	movienet_tools_hsv
+tt0086879	Amadeus (1984)	train	27021/1127	259555	10825.696	2268	259554	our_mp4	movienet_318
+tt0087800	A Nightmare on Elm Street (1984)	test_imsdb	24000/1001	131252	5474.302	946	131251	our_mp4	movienet_tools_hsv
+tt0088683	Agnes of God (1985)	test_imsdb	24000/1001	141842	5915.995	681	141841	our_mp4	movienet_tools_hsv
+tt0088846	Brazil (1985)	train	24000/1001	206208	8600.640	1493	206207	our_mp4	movienet_tools_hsv
+tt0088847	The Breakfast Club (1985)	train	24000/1001	139484	5817.729	1363	139482	our_mp4	movienet_318
+tt0089155	Fletch (1985)	train	24/1	141626	5901.098	1475	141625	our_mp4	movienet_tools_hsv
+tt0089886	Real Genius (1985)	train	24000/1001	152352	6354.357	1213	152351	our_mp4	movienet_tools_hsv
+tt0090022	Silverado (1985)	train	24000/1001	190774	7956.949	1310	190773	our_mp4	movienet_318
+tt0090060	St. Elmo's Fire (1985)	test_imsdb	24000/1001	155655	6492.544	897	155654	our_mp4	movienet_tools_hsv
+tt0090329	Witness (1985)	train	24000/1001	161578	6739.285	1065	161583	our_mp4	movienet_tools_hsv
+tt0090655	April Fool's Day (1986)	train	24000/1001	128033	5341.056	782	128032	our_mp4	movienet_tools_hsv
+tt0090756	Blue Velvet (1986)	val	24000/1001	173410	7232.704	896	173409	our_mp4	movienet_318
+tt0091474	Manhunter (1986)	train	24000/1001	178843	7459.264	890	178842	our_mp4	movienet_tools_hsv
+tt0091738	Peggy Sue Got Married (1986)	train	24000/1001	148368	6188.202	851	148367	our_mp4	movienet_tools_hsv
+tt0091763	Platoon (1986)	train	24000/1001	172380	7189.808	1474	172379	our_mp4	movienet_318
+tt0092699	Broadcast News (1987)	train	24000/1001	190681	7953.001	1179	190680	our_mp4	movienet_tools_hsv
+tt0093177	Hellraiser (1987)	train	24000/1001	134289	5600.990	1309	134288	our_mp4	movienet_tools_hsv
+tt0093565	Moonstruck (1987)	train	24000/1001	146629	6115.754	970	146628	our_mp4	movienet_318
+tt0093773	Predator (1987)	train	24000/1001	153335	6395.456	1526	153334	our_mp4	movienet_tools_hsv
+tt0093779	The Princess Bride (1987)	train	24000/1001	141906	5918.666	1449	141905	our_mp4	movienet_318
+tt0093822	Raising Arizona (1987)	train	24000/1001	135376	5646.314	1324	135375	our_mp4	movienet_tools_hsv
+tt0094008	Someone to Watch Over Me (1987)	train	24000/1001	153169	6389.024	1424	153168	our_mp4	movienet_tools_hsv
+tt0094155	Tin Men (1987)	test_imsdb	2997/125	161601	6740.671	980	161600	our_mp4	movienet_tools_hsv
+tt0094291	Wall Street (1987)	train	24000/1001	180867	7544.576	832	180866	our_mp4	movienet_318
+tt0094631	Alien Nation (1988)	train	24000/1001	129350	5396.011	1277	129349	our_mp4	movienet_tools_hsv
+tt0094812	Bull Durham (1988)	train	24000/1001	155329	6478.526	914	155328	our_mp4	movienet_tools_hsv
+tt0095016	Die Hard (1988)	train	24000/1001	190080	7927.945	1817	190079	our_mp4	movienet_318
+tt0095250	The Big Blue (1988)	train	24/1	242119	10088.480	1529	242118	our_mp4	movienet_tools_hsv
+tt0097165	Dead Poets Society (1989)	test_imsdb	24000/1001	185194	7724.181	1306	185193	our_mp4	movienet_tools_hsv
+tt0097351	Field of Dreams (1989)	train	24000/1001	151812	6331.845	852	151811	our_mp4	movienet_tools_hsv
+tt0097493	Heathers (1988)	test_imsdb	24000/1001	148222	6182.093	1130	148221	our_mp4	movienet_tools_hsv
+tt0097576	Indiana Jones and the Last Crusade (1989)	val	24000/1001	182537	7613.440	1610	182536	our_mp4	movienet_318
+tt0097815	Major League (1989)	train	13978/583	153382	6397.408	1545	153381	our_mp4	movienet_tools_hsv
+tt0098084	Pet Sematary (1989)	train	24000/1001	147820	6165.326	1127	147819	our_mp4	movienet_tools_hsv
+tt0098724	Sex, Lies, and Videotape (1989)	train	24000/1001	143856	5999.994	591	143855	our_mp4	movienet_318
+tt0099077	Awakenings (1990)	train	24000/1001	173615	7241.215	1306	173614	our_mp4	movienet_tools_hsv
+tt0099348	Dances with Wolves (1990)	train	24000/1001	336364	14029.269	2399	336363	our_mp4	movienet_tools_hsv
+tt0099365	Darkman (1990)	train	24000/1001	137242	5724.245	1350	137241	our_mp4	movienet_tools_hsv
+tt0099703	The Grifters (1990)	train	24000/1001	159294	6643.925	637	159293	our_mp4	movienet_tools_hsv
+tt0099739	Hard to Kill (1990)	train	24000/1001	137593	5739.754	1328	137592	our_mp4	movienet_tools_hsv
+tt0099871	Jacob's Ladder (1990)	train	2997/125	163335	6840.277	1579	163334	our_mp4	movienet_tools_hsv
+tt0100405	Pretty Woman (1990)	test_human	24000/1001	172077	7177.128	1132	172074	our_mp4	movienet_318
+tt0100814	Tremors (1990)	test_imsdb	24000/1001	137566	5737.732	1390	137565	our_mp4	movienet_tools_hsv
+tt0100935	Wild at Heart (1990)	train	24000/1001	179760	7497.493	937	179759	our_mp4	movienet_tools_hsv
+tt0101393	Backdraft (1991)	train	24000/1001	197503	8237.525	1686	197502	our_mp4	movienet_tools_hsv
+tt0101410	Barton Fink (1991)	train	24000/1001	168239	7016.968	1013	168238	our_mp4	movienet_tools_hsv
+tt0102492	My Girl (1991)	val	24000/1001	147096	6135.146	1069	147095	our_mp4	movienet_tools_hsv
+tt0102685	Point Break (1991)	train	24000/1001	175641	7325.777	1343	175640	our_mp4	movienet_tools_hsv
+tt0102926	The Silence of the Lambs (1991)	train	24000/1001	170508	7111.688	1158	170507	our_mp4	movienet_318
+tt0103074	Thelma & Louise (1991)	val	24000/1001	186553	7780.815	1159	186552	our_mp4	movienet_318
+tt0103594	1492: Conquest of Paradise (1992)	test_imsdb	25/1	224125	8965.280	1626	224124	our_mp4	movienet_tools_hsv
+tt0103772	Basic Instinct (1992)	train	24000/1001	184503	7695.467	1299	184502	our_mp4	movienet_318
+tt0103776	Batman Returns (1992)	test_human	24000/1001	181952	7589.040	1779	181941	our_mp4	movienet_318
+tt0104036	The Crying Game (1992)	train	24/1	161232	6718.005	829	161231	our_mp4	movienet_tools_hsv
+tt0104257	A Few Good Men (1992)	train	24000/1001	198552	8281.471	1488	198551	our_mp4	movienet_318
+tt0104691	The Last of the Mohicans (1992)	train	24000/1001	164789	6873.385	750	164788	our_mp4	movienet_tools_hsv
+tt0104815	El Mariachi (1992)	train	19061/795	117217	4888.915	1977	117216	our_mp4	movienet_tools_hsv
+tt0105236	Reservoir Dogs (1992)	val	24000/1001	142848	5958.037	645	142847	our_mp4	movienet_318
+tt0106379	Being Human (1994)	train	24000/1001	175384	7314.974	1312	175383	our_mp4	movienet_tools_hsv
+tt0106873	Fatal Instinct (1993)	train	24000/1001	129259	5391.177	1186	129258	our_mp4	movienet_tools_hsv
+tt0107302	Kalifornia (1993)	train	24000/1001	170113	7095.130	1904	170112	our_mp4	movienet_tools_hsv
+tt0107507	Manhattan Murder Mystery (1993)	val	24000/1001	154633	6449.492	517	154632	our_mp4	movienet_tools_hsv
+tt0107808	A Perfect World (1993)	train	24000/1001	198955	8299.296	1760	198954	our_mp4	movienet_318
+tt0107818	Philadelphia (1993)	val	25/1	180540	7221.600	1055	180539	our_mp4	movienet_tools_hsv
+tt0108330	This Boy's Life (1993)	train	24000/1001	165005	6882.084	1123	165004	our_mp4	movienet_318
+tt0108358	Tombstone (1993)	train	24000/1001	186485	7778.104	1551	186484	our_mp4	movienet_tools_hsv
+tt0109445	Clerks (1994)	train	24000/1001	143149	5970.539	422	143148	our_mp4	movienet_tools_hsv
+tt0109707	Ed Wood (1994)	train	24000/1001	182063	7593.628	977	182062	our_mp4	pyscenedetect_luma
+tt0109830	Forrest Gump (1994)	train	24000/1001	204501	8529.479	1015	204419	our_mp4	movienet_tools_hsv
+tt0109838	Freaked (1993)	test_imsdb	24000/1001	114644	4781.653	1407	114643	our_mp4	movienet_tools_hsv
+tt0110074	The Hudsucker Proxy (1994)	train	24000/1001	159312	6645.024	1170	159311	our_mp4	movienet_318
+tt0110265	Killing Zoe (1993)	train	24000/1001	142448	5941.299	958	142447	our_mp4	movienet_tools_hsv
+tt0110329	Leprechaun 2 (1994)	test_imsdb	24000/1001	122882	5125.227	827	122881	our_mp4	movienet_tools_hsv
+tt0110912	Pulp Fiction (1994)	train	24000/1001	222024	9297.548	1152	222023	our_mp4	movienet_tools_hsv
+tt0111127	Serial Mom (1994)	train	24000/1001	134905	5626.663	1579	134904	our_mp4	movienet_tools_hsv
+tt0111149	Shallow Grave (1994)	train	24000/1001	133584	5571.648	1092	133583	our_mp4	movienet_tools_hsv
+tt0111161	The Shawshank Redemption (1994)	val	24000/1001	205054	8552.586	1194	205053	our_mp4	movienet_tools_hsv
+tt0111280	Star Trek: Generations (1994)	train	24000/1001	169708	7078.260	1424	169735	our_mp4	movienet_tools_hsv
+tt0111503	True Lies (1994)	train	24000/1001	202719	8455.210	2226	202718	our_mp4	movienet_tools_hsv
+tt0112346	The American President (1995)	test_imsdb	24000/1001	163129	6803.860	1137	163128	our_mp4	movienet_tools_hsv
+tt0112641	Casino (1995)	val	24000/1001	256546	10700.312	1832	256545	our_mp4	movienet_318
+tt0112857	Devil in a Blue Dress (1995)	train	24000/1001	146030	6090.668	779	146029	our_mp4	movienet_tools_hsv
+tt0113101	Four Rooms (1995)	val	24000/1001	140727	5869.489	1112	140726	our_mp4	movienet_tools_hsv
+tt0113161	Get Shorty (1995)	train	24000/1001	150966	6296.540	1035	150965	our_mp4	movienet_tools_hsv
+tt0113243	Hackers (1995)	train	24000/1001	151489	6318.507	1293	151488	our_mp4	movienet_318
+tt0113540	Kids (1995)	train	24/1	131851	5494.101	608	131850	our_mp4	movienet_tools_hsv
+tt0113627	Leaving Las Vegas (1995)	train	24000/1001	161406	6731.989	912	161405	our_mp4	movienet_tools_hsv
+tt0113677	Living in Oblivion (1995)	train	24000/1001	129590	5405.023	634	129589	our_mp4	movienet_tools_hsv
+tt0113690	Lord of Illusions (1995)	train	24000/1001	174878	7293.870	1872	174877	our_mp4	movienet_tools_hsv
+tt0113972	Nick of Time (1995)	train	24000/1001	127871	5333.286	1485	127870	our_mp4	movienet_tools_hsv
+tt0114388	Sense and Sensibility (1995)	train	24000/1001	196022	8175.751	1238	196021	our_mp4	movienet_318
+tt0114709	Toy Story (1995)	train	24000/1001	116606	4863.567	1578	116605	our_mp4	movienet_tools_hsv
+tt0114746	Twelve Monkeys (1995)	test_human	24000/1001	186335	7771.722	1302	186334	our_mp4	movienet_318
+tt0115736	Bound (1996)	train	24000/1001	156164	6513.424	1020	156163	our_mp4	movienet_tools_hsv
+tt0115986	The Crow: City of Angels (1996)	train	24000/1001	123495	5151.552	562	123494	our_mp4	movienet_tools_hsv
+tt0116282	Fargo (1996)	test_human	24000/1001	141329	5894.699	760	141328	our_mp4	movienet_318
+tt0116367	From Dusk Till Dawn (1996)	val	24000/1001	155132	6470.400	2039	155131	our_mp4	movienet_318
+tt0116409	The Ghost and the Darkness (1996)	train	24000/1001	158237	6599.851	1728	158236	our_mp4	movienet_tools_hsv
+tt0116695	Jerry Maguire (1996)	train	24000/1001	199320	8313.312	2164	199319	our_mp4	movienet_tools_hsv
+tt0116905	Lone Star (1996)	val	24000/1001	194746	8122.531	1206	194745	our_mp4	movienet_tools_hsv
+tt0117060	Mission: Impossible (1996)	test_human	24000/1001	158543	6612.736	1537	158542	our_mp4	movienet_318
+tt0117571	Scream (1996)	train	24000/1001	159584	6656.384	1485	159583	our_mp4	movienet_tools_hsv
+tt0117666	Sling Blade (1996)	train	24000/1001	212579	8866.504	309	193727	our_mp4	movienet_tools_hsv
+tt0117802	Swingers (1996)	train	24000/1001	138715	5785.609	844	138714	our_mp4	movienet_tools_hsv
+tt0117951	Trainspotting (1996)	train	24000/1001	135007	5631.019	1217	135004	our_mp4	movienet_318
+tt0118158	White Squall (1996)	train	24000/1001	185516	7737.600	1924	185515	our_mp4	movienet_tools_hsv
+tt0118548	Absolute Power (1997)	train	24000/1001	174283	7270.144	1471	174282	our_mp4	movienet_tools_hsv
+tt0118655	Austin Powers: International Man of Mystery (1997)	train	24000/1001	128882	5375.537	1388	128881	our_mp4	movienet_tools_hsv
+tt0118771	Breakdown (1997)	train	24000/1001	133855	5591.680	1485	133854	our_mp4	movienet_tools_hsv
+tt0118842	Chasing Amy (1997)	train	24000/1001	162769	6788.824	925	162768	our_mp4	movienet_tools_hsv
+tt0119081	Event Horizon (1997)	train	24000/1001	138031	5757.400	1683	138030	our_mp4	movienet_tools_hsv
+tt0119116	The Fifth Element (1997)	train	24000/1001	181104	7553.557	2296	181103	our_mp4	movienet_tools_hsv
+tt0119177	Gattaca (1997)	train	24000/1001	153144	6387.471	739	153141	our_mp4	movienet_tools_hsv
+tt0119217	Good Will Hunting (1997)	train	24000/1001	182054	7593.451	1199	182053	our_mp4	movienet_tools_hsv
+tt0119314	The Horse Whisperer (1998)	train	24000/1001	243501	10156.021	2502	243500	our_mp4	movienet_tools_hsv
+tt0119381	Inventing the Abbotts (1997)	test_imsdb	24000/1001	154129	6428.464	1060	154128	our_mp4	movienet_tools_hsv
+tt0119396	Jackie Brown (1997)	train	24000/1001	222074	9262.336	1202	222073	our_mp4	movienet_318
+tt0119488	L.A. Confidential (1997)	test_human	13978/583	198359	8273.280	1780	198358	our_mp4	movienet_318
+tt0119643	Meet Joe Black (1998)	train	24000/1001	259736	10833.301	1589	259735	our_mp4	movienet_tools_hsv
+tt0119654	Men in Black (1997)	train	24000/1001	140952	5878.976	1300	140951	our_mp4	movienet_318
+tt0120157	Soldier (1998)	train	24000/1001	142150	5928.840	1556	142149	our_mp4	movienet_tools_hsv
+tt0120201	Starship Troopers (1997)	train	24000/1001	186241	7767.915	2189	186240	our_mp4	movienet_tools_hsv
+tt0120202	State and Main (2000)	val	24000/1001	151880	6334.688	902	151879	our_mp4	movienet_tools_hsv
+tt0120255	The Sweet Hereafter (1997)	train	24000/1001	161341	6729.348	474	161340	our_mp4	movienet_tools_hsv
+tt0120399	U Turn (1997)	train	24000/1001	178984	7465.208	2485	178983	our_mp4	movienet_tools_hsv
+tt0120601	Being John Malkovich (1999)	train	24000/1001	162350	6771.498	889	162349	our_mp4	movienet_tools_hsv
+tt0120655	Dogma (1999)	train	24000/1001	184416	7691.809	2023	184415	our_mp4	movienet_318
+tt0120667	Fantastic Four (2005)	train	24000/1001	151733	6329.472	2362	151732	our_mp4	movienet_tools_hsv
+tt0120669	Fear and Loathing in Las Vegas (1998)	train	24000/1001	170439	7108.928	1067	170438	our_mp4	movienet_tools_hsv
+tt0120684	Gods and Monsters (1998)	test_imsdb	24000/1001	151417	6315.351	1248	151416	our_mp4	movienet_tools_hsv
+tt0120689	The Green Mile (1999)	test_human	24000/1001	271359	11318.037	2398	271356	our_mp4	movienet_318
+tt0120696	Hard Rain (1998)	train	24000/1001	139335	5811.435	1742	139334	our_mp4	movienet_tools_hsv
+tt0120738	Lost in Space (1998)	val	2997/125	187233	7809.266	2069	187232	our_mp4	movienet_tools_hsv
+tt0120751	Mighty Joe Young (1998)	train	24000/1001	164391	6864.811	1799	164390	our_mp4	movienet_tools_hsv
+tt0120780	Out of Sight (1998)	val	24000/1001	176695	7369.695	1599	176692	our_mp4	movienet_318
+tt0120789	Pleasantville (1998)	train	24000/1001	179072	7468.842	1772	179071	our_mp4	movienet_tools_hsv
+tt0120891	Wild Wild West (1999)	test_imsdb	24000/1001	152490	6360.187	1846	152489	our_mp4	movienet_tools_hsv
+tt0120902	The X Files (1998)	train	24000/1001	176494	7361.271	1698	176493	our_mp4	movienet_318
+tt0122529	Henry Fool (1997)	test_imsdb	24000/1001	197671	8244.543	705	197670	our_mp4	movienet_tools_hsv
+tt0122933	Analyze This (1999)	train	24000/1001	148991	6214.166	1231	148990	our_mp4	movienet_tools_hsv
+tt0124198	Very Bad Things (1998)	train	24000/1001	144624	6033.045	1572	144623	our_mp4	movienet_tools_hsv
+tt0125439	Notting Hill (1999)	train	24000/1001	178320	7437.513	1525	178319	our_mp4	movienet_tools_hsv
+tt0126886	Election (1999)	train	24000/1001	148386	6188.933	941	148385	our_mp4	movienet_318
+tt0128445	Rushmore (1998)	train	24000/1001	133825	5581.701	848	133823	our_mp4	movienet_318
+tt0128853	You've Got Mail (1998)	train	24000/1001	171744	7164.224	1271	171743	our_mp4	movienet_tools_hsv
+tt0132910	The Crow: Salvation (2000)	test_imsdb	24000/1001	146506	6119.264	1883	146505	our_mp4	movienet_tools_hsv
+tt0133952	The Siege (1998)	val	24000/1001	167013	6965.917	1932	167012	our_mp4	movienet_tools_hsv
+tt0134119	The Talented Mr. Ripley (1999)	train	24000/1001	192407	8333.738	1612	192406	our_mp4	movienet_318
+tt0134847	Pitch Black (2000)	train	24000/1001	161003	6715.307	2392	161002	our_mp4	movienet_tools_hsv
+tt0138097	Shakespeare in Love (1998)	val	24000/1001	177855	7418.197	1787	177808	our_mp4	movienet_318
+tt0138704	Pi (1998)	train	24000/1001	120970	5045.457	604	120969	our_mp4	movienet_tools_hsv
+tt0139134	Cruel Intentions (1999)	train	24000/1001	140174	5847.744	1145	140173	our_mp4	movienet_tools_hsv
+tt0139239	Go (1999)	train	24000/1001	146606	6114.692	1507	146605	our_mp4	movienet_tools_hsv
+tt0139414	Lake Placid (1999)	train	24000/1001	118152	4928.085	1113	118151	our_mp4	movienet_tools_hsv
+tt0144084	American Psycho (2000)	train	24000/1001	146784	6122.241	1038	146783	our_mp4	movienet_tools_hsv
+tt0144117	The Boondock Saints (1999)	train	2997/125	156009	6506.882	1463	156008	our_mp4	movienet_tools_hsv
+tt0146309	Thirteen Days (2000)	train	24000/1001	209394	8733.475	1843	209393	our_mp4	movienet_tools_hsv
+tt0147800	10 Things I Hate About You (1999)	train	24000/1001	140413	5856.476	849	140412	our_mp4	movienet_tools_hsv
+tt0157503	Drop Dead Gorgeous (1999)	train	24000/1001	140832	5873.888	1113	140831	our_mp4	movienet_tools_hsv
+tt0159382	Croupier (1998)	val	24000/1001	135857	5666.394	757	135856	our_mp4	movienet_tools_hsv
+tt0162346	Ghost World (2001)	train	24000/1001	160455	6692.311	1057	160454	our_mp4	movienet_tools_hsv
+tt0163187	Runaway Bride (1999)	train	24000/1001	167377	6981.024	1437	167376	our_mp4	movienet_tools_hsv
+tt0163651	American Pie (1999)	train	24000/1001	137566	5737.649	1477	137565	our_mp4	movienet_tools_hsv
+tt0163988	Bringing Out the Dead (1999)	val	24000/1001	174096	7261.254	1717	174095	our_mp4	movienet_tools_hsv
+tt0165710	Detroit Rock City (1999)	train	24000/1001	136097	5677.376	2229	136096	our_mp4	movienet_tools_hsv
+tt0166943	Music of the Heart (1999)	train	24000/1001	177546	7405.148	1566	177545	our_mp4	movienet_tools_hsv
+tt0167404	The Sixth Sense (1999)	val	24000/1001	154419	6440.643	672	154418	our_mp4	movienet_318
+tt0169547	American Beauty (1999)	train	24000/1001	175023	7300.001	1037	175022	our_mp4	movienet_318
+tt0181865	Traffic (2000)	train	24000/1001	211607	8825.920	1393	211606	our_mp4	movienet_tools_hsv
+tt0181875	Almost Famous (2000)	val	24000/1001	232321	9689.847	2434	232320	our_mp4	movienet_tools_hsv
+tt0183523	Mission to Mars (2000)	train	24/1	163657	6819.125	908	163656	our_mp4	movienet_tools_hsv
+tt0185014	Wonder Boys (2000)	test_imsdb	24000/1001	160022	6674.251	1386	160021	our_mp4	movienet_tools_hsv
+tt0185431	Little Nicky (2000)	train	24000/1001	129869	5416.640	2006	129868	our_mp4	movienet_tools_hsv
+tt0190332	Crouching Tiger, Hidden Dragon (2000)	test_human	24000/1001	172968	7214.208	1646	172967	our_mp4	movienet_318
+tt0195714	Final Destination (2000)	train	24000/1001	141027	5882.015	1688	141026	our_mp4	movienet_tools_hsv
+tt0217869	Unbreakable (2000)	train	24000/1001	153433	6407.488	244	153432	our_mp4	movienet_tools_hsv
+tt0218967	The Family Man (2000)	test_imsdb	24000/1001	181127	7554.505	1339	181126	our_mp4	movienet_tools_hsv
+tt0221027	Blow (2001)	train	24000/1001	177575	7406.441	994	177574	our_mp4	movienet_tools_hsv
+tt0238546	Queen of the Damned (2002)	train	24000/1001	145979	6088.624	1092	145978	our_mp4	movienet_tools_hsv
+tt0240772	Ocean's Eleven (2001)	train	24000/1001	167692	6994.304	1182	167690	our_mp4	movienet_318
+tt0246578	Donnie Darko (2001)	train	24000/1001	192553	8031.148	1278	192552	our_mp4	movienet_318
+tt0247199	The Believer (2001)	train	24/1	142502	5937.611	1068	142501	our_mp4	movienet_tools_hsv
+tt0248667	Ali (2001)	train	24000/1001	225264	9395.499	3200	225263	our_mp4	movienet_tools_hsv
+tt0250494	Legally Blonde (2001)	train	24000/1001	138114	5760.588	1452	138113	our_mp4	movienet_tools_hsv
+tt0251736	House of 1000 Corpses (2003)	train	24000/1001	127969	5337.493	1374	127968	our_mp4	movienet_tools_hsv
+tt0253474	The Pianist (2002)	test_human	24000/1001	213982	8924.992	1212	213981	our_mp4	movienet_318
+tt0253754	Star Trek: Nemesis (2002)	train	24000/1001	167568	6989.012	2162	167606	our_mp4	movienet_tools_hsv
+tt0259711	Vanilla Sky (2001)	train	24000/1001	190799	7957.992	1870	190798	our_mp4	movienet_tools_hsv
+tt0266915	Rush Hour 2 (2001)	train	24000/1001	129639	5407.125	1691	129638	our_mp4	movienet_tools_hsv
+tt0270288	Confessions of a Dangerous Mind (2002)	train	24000/1001	163216	6807.573	714	163215	our_mp4	movienet_tools_hsv
+tt0277027	I Am Sam (2001)	train	24000/1001	190338	7938.764	1799	190337	our_mp4	movienet_tools_hsv
+tt0278435	Enough (2002)	train	24000/1001	166079	6926.878	1603	166078	our_mp4	movienet_tools_hsv
+tt0286106	Signs (2002)	train	24000/1001	153223	6390.759	639	153222	our_mp4	movienet_318
+tt0289043	28 Days Later... (2002)	train	24000/1001	163944	6837.866	1668	163943	our_mp4	movienet_tools_hsv
+tt0289992	The Life of David Gale (2003)	train	16999/709	187449	7818.186	1675	187448	our_mp4	movienet_tools_hsv
+tt0309593	Final Destination 2 (2003)	train	24000/1001	129739	5411.231	1430	129738	our_mp4	movienet_tools_hsv
+tt0318374	The Cooler (2003)	test_imsdb	25/1	146841	5878.240	1126	146840	our_mp4	movienet_tools_hsv
+tt0319061	Big Fish (2003)	test_human	24000/1001	180040	7509.290	1838	180037	our_mp4	movienet_318
+tt0325980	Pirates of the Caribbean: The Curse of the Black Pearl (2003)	train	24000/1001	192255	8019.179	2608	192254	our_mp4	movienet_tools_hsv
+tt0327597	Coraline (2009)	val	24000/1001	136787	5705.301	1165	136786	our_mp4	movienet_tools_hsv
+tt0328099	Malibu's Most Wanted (2003)	train	24000/1001	124005	5172.096	1496	124004	our_mp4	movienet_tools_hsv
+tt0333766	Garden State (2004)	val	24000/1001	145992	6089.557	882	145991	our_mp4	movienet_tools_hsv
+tt0337741	Something's Gotta Give (2003)	test_imsdb	24000/1001	184559	7697.696	1914	184558	our_mp4	movienet_tools_hsv
+tt0351977	Walking Tall (2004)	train	24000/1001	124152	5178.256	1753	124151	our_mp4	movienet_tools_hsv
+tt0359013	Blade: Trinity (2004)	train	24000/1001	176016	7341.365	2733	176015	our_mp4	movienet_tools_hsv
+tt0360717	King Kong (2005)	train	13978/583	276763	11543.423	3299	276762	our_mp4	movienet_tools_hsv
+tt0361748	Inglourious Basterds (2009)	test_human	24000/1001	220095	9179.818	1448	219914	our_mp4	movienet_318
+tt0365737	Syriana (2005)	train	24000/1001	183771	7664.875	1319	183770	our_mp4	movienet_tools_hsv
+tt0371246	Spanglish (2004)	train	24000/1001	188616	7866.869	1853	188615	our_mp4	movienet_tools_hsv
+tt0379725	Capote (2005)	val	24000/1001	164420	6857.771	885	164419	our_mp4	movienet_tools_hsv
+tt0379786	Serenity (2005)	test_human	24000/1001	171249	7142.570	2135	171248	our_mp4	movienet_318
+tt0383028	Synecdoche, New York (2008)	train	24000/1001	178127	7429.547	1536	178126	our_mp4	movienet_tools_hsv
+tt0393109	Brick (2005)	train	24000/1001	158010	6590.417	1168	158009	our_mp4	movienet_tools_hsv
+tt0399295	Lord of War (2005)	train	24000/1001	175103	7303.360	1683	175102	our_mp4	movienet_tools_hsv
+tt0402910	Chaos (2005)	val	24000/1001	153000	6381.483	1790	152999	our_mp4	movienet_tools_hsv
+tt0408236	Sweeney Todd: The Demon Barber of Fleet Street (2007)	val				1678	167408	movienet_copy	movienet_318
+tt0413267	Shrek the Third (2007)	train	24000/1001	133443	5566.251	1177	133442	our_mp4	movienet_tools_hsv
+tt0414055	Elizabeth: The Golden Age (2007)	train	24000/1001	165232	6891.635	733	165231	our_mp4	movienet_tools_hsv
+tt0414387	Pride & Prejudice (2005)	train	24000/1001	184563	7697.940	1079	184562	our_mp4	movienet_318
+tt0421715	The Curious Case of Benjamin Button (2008)	train	24000/1001	229251	9561.677	1162	229250	our_mp4	movienet_318
+tt0441773	Kung Fu Panda (2008)	train	24000/1001	132575	5529.483	1340	132574	our_mp4	movienet_tools_hsv
+tt0443272	Lincoln (2012)	test_human	24000/1001	215713	8997.113	919	215712	our_mp4	movienet_318
+tt0446029	Scott Pilgrim vs. the World (2010)	train	24000/1001	161689	6743.862	2765	161688	our_mp4	movienet_tools_hsv
+tt0449467	Babel (2006)	train	24000/1001	195791	8610.303	2490	195773	our_mp4	movienet_tools_hsv
+tt0451279	Wonder Woman (2017)	test_imsdb	24000/1001	203220	8476.000	1929	203219	our_mp4	movienet_tools_hsv
+tt0452623	Gone Baby Gone (2007)	train	24000/1001	163887	6835.537	1576	163886	our_mp4	movienet_tools_hsv
+tt0453562	42 (2013)	test_imsdb	24000/1001	184487	7695.765	1358	184486	our_mp4	movienet_tools_hsv
+tt0454876	Life of Pi (2012)	train	24000/1001	182687	7619.695	1241	182686	our_mp4	movienet_318
+tt0458352	The Devil Wears Prada (2006)	train	24000/1001	157363	6563.541	1786	157362	our_mp4	movienet_tools_hsv
+tt0462200	Black Snake Moan (2006)	val	24000/1001	166248	6933.952	1351	166247	our_mp4	movienet_tools_hsv
+tt0466893	Margaret (2011)	test_imsdb	24000/1001	215617	8993.043	1396	215616	our_mp4	movienet_tools_hsv
+tt0467406	Juno (2007)	train	24000/1001	138214	5764.906	1098	138213	our_mp4	movienet_318
+tt0470752	Ex Machina (2014)	train	24000/1001	155748	6496.032	893	155747	our_mp4	movienet_tools_hsv
+tt0477348	No Country for Old Men (2007)	train	24000/1001	175754	7330.490	1299	175753	our_mp4	movienet_tools_hsv
+tt0478311	Knocked Up (2007)	train	24000/1001	191262	7977.219	1933	191261	our_mp4	movienet_tools_hsv
+tt0481499	The Croods (2013)	val	24000/1001	141863	5916.992	1270	141862	our_mp4	movienet_tools_hsv
+tt0499549	Avatar (2009)	train	24000/1001	256291	10689.513	2724	256290	our_mp4	movienet_318
+tt0765443	Eastern Promises (2007)	test_imsdb	24000/1001	144656	6033.486	1124	144655	our_mp4	movienet_tools_hsv
+tt0780571	Mr. Brooks (2007)	test_human	24000/1001	173661	7243.264	1365	173657	our_mp4	movienet_318
+tt0787474	The Boxtrolls (2014)	train	24000/1001	138335	5769.806	1192	138334	our_mp4	movienet_tools_hsv
+tt0790636	Dallas Buyers Club (2013)	train	24000/1001	168239	7017.052	1045	168238	our_mp4	movienet_tools_hsv
+tt0795351	Case 39 (2009)	train	24000/1001	157417	6565.684	1934	157416	our_mp4	movienet_tools_hsv
+tt0795368	Death at a Funeral (2007)	train	24000/1001	130666	5449.986	944	130665	our_mp4	movienet_tools_hsv
+tt0796366	Star Trek (2009)	train	24000/1001	182464	7610.353	2270	182463	our_mp4	movienet_318
+tt0800369	Thor (2011)	train	24000/1001	165210	6890.731	1687	165209	our_mp4	movienet_tools_hsv
+tt0810819	The Danish Girl (2015)	train	24000/1001	172100	7178.005	1360	172099	our_mp4	movienet_tools_hsv
+tt0811080	Speed Racer (2008)	train	24000/1001	194244	8101.601	4047	194243	our_mp4	movienet_tools_hsv
+tt0824747	Changeling (2008)	train	24000/1001	204148	8514.850	1739	204142	our_mp4	movienet_318
+tt0824758	The Last Station (2009)	val	24000/1001	162288	6768.788	1160	162287	our_mp4	movienet_tools_hsv
+tt0840361	The Town (2010)	train	24000/1001	216577	9034.133	2426	216576	our_mp4	movienet_tools_hsv
+tt0842926	The Kids Are All Right (2010)	test_imsdb	24000/1001	152885	6376.662	1391	152884	our_mp4	movienet_tools_hsv
+tt0848228	The Avengers (2012)	train	24000/1001	205591	8574.983	2873	205590	our_mp4	movienet_318
+tt0857191	The Visitor (2007)	train	24000/1001	149246	6224.852	1016	149245	our_mp4	movienet_tools_hsv
+tt0862846	Sunshine Cleaning (2008)	train	24000/1001	131328	5477.472	1003	131327	our_mp4	movienet_tools_hsv
+tt0875034	Nine (2009)	test_imsdb	24000/1001	170518	7112.092	1424	170517	our_mp4	movienet_tools_hsv
+tt0878804	The Blind Side (2009)	train	24000/1001	184928	7713.164	2034	184927	our_mp4	movienet_tools_hsv
+tt0887883	Burn After Reading (2008)	train	24000/1001	137974	5754.791	1071	137973	our_mp4	movienet_tools_hsv
+tt0892769	How to Train Your Dragon (2010)	train	24000/1001	140763	5871.104	1512	140762	our_mp4	movienet_tools_hsv
+tt0898367	The Road (2009)	val	24000/1001	160177	6680.841	1072	160176	our_mp4	movienet_318
+tt0947798	Black Swan (2010)	train	24000/1001	155544	6487.550	1568	155543	our_mp4	movienet_318
+tt0959337	Revolutionary Road (2008)	train	24000/1001	171557	7155.498	922	171556	our_mp4	movienet_318
+tt0975645	Hitchcock (2012)	train	24000/1001	141480	5900.978	1196	141479	our_mp4	movienet_tools_hsv
+tt0976051	The Reader (2008)	test_human	24000/1001	178341	7438.400	1288	178340	our_mp4	movienet_318
+tt0977855	Fair Game (2010)	train	24000/1001	155045	6466.669	1261	155044	our_mp4	movienet_318
+tt0978759	Frozen River (2008)	val	24000/1001	139440	5815.840	1109	139439	our_mp4	movienet_tools_hsv
+tt1007029	The Iron Lady (2011)	train	24000/1001	151008	6298.552	1253	151007	our_mp4	movienet_tools_hsv
+tt1023114	The Way Back (2010)	train	24000/1001	191614	7991.984	1018	191613	our_mp4	movienet_tools_hsv
+tt1034032	Gamer (2009)	train	24000/1001	136311	5685.585	2682	136310	our_mp4	movienet_tools_hsv
+tt1034303	Defiance (2008)	test_imsdb	24000/1001	196800	8208.325	2468	196799	our_mp4	movienet_tools_hsv
+tt1038686	Legion (2010)	train	24000/1001	144046	6008.064	1460	144045	our_mp4	movienet_tools_hsv
+tt1045658	Silver Linings Playbook (2012)	train	24000/1001	175631	7325.397	1634	175630	our_mp4	movienet_tools_hsv
+tt1045772	I Love You Phillip Morris (2009)	train	24000/1001	140403	5856.059	1037	140352	our_mp4	movienet_318
+tt1046947	Last Chance Harvey (2008)	train	24000/1001	133296	5559.616	935	133295	our_mp4	movienet_tools_hsv
+tt1049413	Up (2009)	train	24000/1001	138283	5767.637	1360	138282	our_mp4	movienet_tools_hsv
+tt1057500	Invictus (2009)	train	24000/1001	192241	8018.135	1823	192240	our_mp4	movienet_tools_hsv
+tt1058017	The Invention of Lying (2009)	train	24000/1001	143473	5984.020	1482	143472	our_mp4	movienet_tools_hsv
+tt1065073	Boyhood (2014)	train	24000/1001	238281	9938.411	2046	238280	our_mp4	movienet_tools_hsv
+tt1124035	The Ides of March (2011)	train	24000/1001	145560	6071.148	874	145559	our_mp4	movienet_318
+tt1126590	Big Eyes (2014)	test_imsdb	24000/1001	152110	6344.427	1294	152109	our_mp4	movienet_tools_hsv
+tt1127180	Drag Me to Hell (2009)	train	24000/1001	142169	5930.016	1693	142168	our_mp4	movienet_tools_hsv
+tt1130080	The Informant! (2009)	val	24000/1001	155736	6496.531	956	155735	our_mp4	movienet_tools_hsv
+tt1131734	Jennifer's Body (2009)	train	24000/1001	154634	6449.667	1672	154633	our_mp4	movienet_tools_hsv
+tt1142988	The Ugly Truth (2009)	test_imsdb	24000/1001	138046	5757.991	892	138045	our_mp4	movienet_tools_hsv
+tt1160419		train	2997/125	223576	9324.992	1315	223575	our_mp4	movienet_tools_hsv
+tt1174732	An Education (2009)	train	24000/1001	144360	6021.015	1115	144359	our_mp4	movienet_tools_hsv
+tt1188729	Pandorum (2009)	train	24/1	155304	6471.125	2301	155303	our_mp4	movienet_tools_hsv
+tt1189340	The Lincoln Lawyer (2011)	train	24000/1001	170444	7109.034	1542	170443	our_mp4	movienet_tools_hsv
+tt1193138	Up in the Air (2009)	train	24000/1001	157296	6560.679	1608	157295	our_mp4	movienet_318
+tt1194263	Get Low (2009)	test_imsdb	24000/1001	148774	6205.184	1215	148773	our_mp4	movienet_tools_hsv
+tt1198138	Obsessed (2009)	train	13978/583	155332	6478.656	1895	155331	our_mp4	movienet_tools_hsv
+tt1216475	Cars 2 (2011)	train	24000/1001	152881	6376.501	2077	152880	our_mp4	movienet_tools_hsv
+tt1225822	Extract (2009)	train	24/1	132029	5501.216	1412	132028	our_mp4	movienet_tools_hsv
+tt1226271	The Damned United (2009)	train	24000/1001	140354	5853.931	1043	140353	our_mp4	movienet_tools_hsv
+tt1226774	In the Loop (2009)	train	24000/1001	152159	6346.423	1341	152158	our_mp4	movienet_tools_hsv
+tt1229822	Jane Eyre (2011)	train	24000/1001	172883	7210.795	781	172882	our_mp4	movienet_tools_hsv
+tt1234548	The Men Who Stare at Goats (2009)	train	24000/1001	134880	5625.703	975	134879	our_mp4	movienet_tools_hsv
+tt1242432	I Spit on Your Grave (2010)	train	24000/1001	155713	6494.656	1649	155710	our_mp4	movienet_tools_hsv
+tt1276104	Looper (2012)	train	24000/1001	171024	7133.209	1723	171023	our_mp4	movienet_tools_hsv
+tt1285016	The Social Network (2010)	train	24000/1001	173280	7227.303	2204	173277	our_mp4	movienet_318
+tt1291584	Warrior (2011)	train				2190	201259	movienet_copy	movienet_318
+tt1311071	Kill Your Darlings (2013)	train	24000/1001	147792	6164.241	1542	147791	our_mp4	movienet_tools_hsv
+tt1322269	August: Osage County (2013)	train	24/1	173979	7249.208	1187	173978	our_mp4	movienet_tools_hsv
+tt13287846		train	24000/1001	228566	9533.107	1134	228565	our_mp4	movienet_tools_hsv
+tt1340800	Tinker Tailor Soldier Spy (2011)	train	24000/1001	183241	7642.795	1013	183237	our_mp4	movienet_318
+tt1345836	The Dark Knight Rises (2012)	train	24000/1001	236711	9872.905	2369	236710	our_mp4	movienet_tools_hsv
+tt13651794		train	24/1	168593	7024.928	435	168592	our_mp4	movienet_tools_hsv
+tt1372686	Coriolanus (2011)	train	24000/1001	177408	7399.475	1595	177407	our_mp4	movienet_tools_hsv
+tt1403177	Hesher (2010)	test_imsdb	24000/1001	152388	6355.904	745	152387	our_mp4	movienet_tools_hsv
+tt1403981	Remember Me (2010)	train	24000/1001	161590	6740.010	730	161589	our_mp4	movienet_tools_hsv
+tt1412386	The Best Exotic Marigold Hotel (2011)	test_human	24000/1001	178033	7425.579	1488	178031	our_mp4	movienet_318
+tt14160834		train	24/1	155874	6494.750	312	155873	our_mp4	movienet_tools_hsv
+tt14230388		train	24000/1001	151950	6337.581	207	151949	our_mp4	movienet_tools_hsv
+tt14230458		train	24/1	203926	8496.917	1362	203925	our_mp4	movienet_tools_hsv
+tt1431045	Deadpool (2016)	train	13978/583	155513	6486.239	2052	155512	our_mp4	movienet_tools_hsv
+tt1446192	Rise of the Guardians (2012)	train	24000/1001	139825	5831.951	1778	139824	our_mp4	movienet_tools_hsv
+tt1454029	The Help (2011)	train	24000/1001	210388	8775.083	1585	210387	our_mp4	movienet_318
+tt1458175	The Next Three Days (2010)	train	24000/1001	191539	7988.895	1818	191538	our_mp4	movienet_tools_hsv
+tt1465522	Tucker and Dale vs Evil (2010)	train	24000/1001	127417	5314.351	1246	127416	our_mp4	movienet_tools_hsv
+tt14849194		val	24000/1001	191949	8005.873	967	191948	our_mp4	movienet_tools_hsv
+tt1486190	Tamara Drewe (2010)	train	13978/583	160440	6691.696	1193	160439	our_mp4	movienet_tools_hsv
+tt1502404	Drive Angry (2011)	train	24000/1001	150155	6262.720	2062	150154	our_mp4	movienet_tools_hsv
+tt1517268		train	24000/1001	164047	6842.144	2000	164046	our_mp4	movienet_tools_hsv
+tt1521197	Anonymous (2011)	train	24000/1001	186960	7797.790	999	186959	our_mp4	movienet_tools_hsv
+tt1525366	Grabbers (2012)	train	24000/1001	134977	5629.824	1358	134976	our_mp4	movienet_tools_hsv
+tt1532503	Beginners (2010)	train	24000/1001	150290	6268.429	649	150289	our_mp4	movienet_tools_hsv
+tt15398776		train	24000/1001	259472	10822.176	2518	259471	our_mp4	movienet_tools_hsv
+tt15671028		train	24000/1001	148720	6202.880	1689	148719	our_mp4	movienet_tools_hsv
+tt1568346	The Girl with the Dragon Tattoo (2011)	train	24000/1001	227495	9488.521	2128	227494	our_mp4	movienet_tools_hsv
+tt1568911	War Horse (2011)	test_imsdb	24000/1001	210984	8799.915	1021	210983	our_mp4	movienet_tools_hsv
+tt1605783	Midnight in Paris (2011)	train	24000/1001	135146	5636.714	337	135145	our_mp4	movienet_tools_hsv
+tt1606392	Win Win (2011)	train	24000/1001	152519	6361.438	1488	152518	our_mp4	movienet_tools_hsv
+tt1615147	Margin Call (2011)	train	25/1	153204	6128.256	867	153203	our_mp4	movienet_tools_hsv
+tt1623288	ParaNorman (2012)	test_imsdb	24000/1001	132711	5535.238	1163	132710	our_mp4	movienet_tools_hsv
+tt1637725	Ted (2012)	train	24000/1001	152568	6363.440	1939	152567	our_mp4	movienet_318
+tt1646971	How to Train Your Dragon 2 (2014)	train	24000/1001	146616	6115.192	1699	146615	our_mp4	movienet_tools_hsv
+tt1650062	Super 8 (2011)	train	24000/1001	160849	6708.864	1656	160848	our_mp4	movienet_tools_hsv
+tt1655420	My Week with Marilyn (2011)	train	2997/125	142298	5935.268	1495	142297	our_mp4	movienet_tools_hsv
+tt1659337	The Perks of Being a Wallflower (2012)	val	24000/1001	147694	6160.196	1447	147693	our_mp4	movienet_318
+tt1675192	Take Shelter (2011)	val	24000/1001	174192	7265.365	859	174191	our_mp4	movienet_tools_hsv
+tt1690953	Despicable Me 2 (2013)	train	24000/1001	140948	5878.827	1482	140947	our_mp4	movienet_tools_hsv
+tt1707386	Les Misérables (2012)	test_human	24000/1001	227158	9474.382	2549	227157	our_mp4	movienet_318
+tt1723811	Shame (2011)	train	24000/1001	145489	6068.224	330	145487	our_mp4	movienet_318
+tt1735898	Snow White and the Huntsman (2012)	train	24000/1001	189260	7893.803	2175	189259	our_mp4	movienet_tools_hsv
+tt1748122	Moonrise Kingdom (2012)	train	24/1	134849	5618.833	658	134848	our_mp4	movienet_tools_hsv
+tt17526714		train	24/1	203203	8466.816	2871	203202	our_mp4	movienet_tools_hsv
+tt1764183	Arbitrage (2012)	train	24000/1001	154609	6448.609	1320	154608	our_mp4	movienet_tools_hsv
+tt1781769	Anna Karenina (2012)	train	24000/1001	186356	7772.723	1504	186355	our_mp4	movienet_tools_hsv
+tt1790885	Zero Dark Thirty (2012)	train	24000/1001	225839	9419.452	2225	225838	our_mp4	movienet_tools_hsv
+tt1798709	Her (2013)	train	24000/1001	181027	7550.485	569	181026	our_mp4	movienet_tools_hsv
+tt1800241	American Hustle (2013)	train	24000/1001	198624	8284.359	1434	198623	our_mp4	movienet_318
+tt1853728	Django Unchained (2012)	train	24000/1001	237909	9922.871	1673	237908	our_mp4	movienet_tools_hsv
+tt1907668	Flight (2012)	train	24000/1001	199367	8315.371	1008	199366	our_mp4	movienet_318
+tt1935179	Mud (2012)	test_imsdb	24000/1001	187988	7840.750	1670	187987	our_mp4	movienet_tools_hsv
+tt2024544	12 Years a Slave (2013)	test_human	24000/1001	193009	8050.167	728	193008	our_mp4	movienet_318
+tt2063781	Smashed (2012)	train	24000/1001	116688	4866.945	676	116687	our_mp4	movienet_tools_hsv
+tt21064584		train	24000/1001	189972	7923.424	555	189971	our_mp4	movienet_tools_hsv
+tt21192142		test_imsdb	60/1	368538	6142.336	674	368537	our_mp4	movienet_tools_hsv
+tt2125435	Beasts of the Southern Wild (2012)	train	24000/1001	134257	5599.637	955	134256	our_mp4	movienet_tools_hsv
+tt2179136	American Sniper (2014)	train	24000/1001	190844	7959.979	1983	190843	our_mp4	movienet_tools_hsv
+tt2180411	Into the Woods (2014)	train	24000/1001	179474	7485.675	1003	179473	our_mp4	movienet_tools_hsv
+tt21823606		train	24/1	129299	5387.459	914	129298	our_mp4	movienet_tools_hsv
+tt21867434		test_imsdb	24000/1001	172273	7185.248	1134	172272	our_mp4	movienet_tools_hsv
+tt21942866		train	24000/1001	146432	6107.435	1419	146431	our_mp4	movienet_tools_hsv
+tt22041854		train	24000/1001	162202	6765.184	548	162201	our_mp4	movienet_tools_hsv
+tt2235108	Dear White People (2014)	test_imsdb	24000/1001	156001	6506.625	1213	156000	our_mp4	movienet_tools_hsv
+tt23055660		val	24/1	201409	8392.042	486	201408	our_mp4	movienet_tools_hsv
+tt2334649	Fruitvale Station (2013)	test_imsdb	24000/1001	122302	5101.163	913	122301	our_mp4	movienet_tools_hsv
+tt23472210		train	24000/1001	149664	6242.236	883	149663	our_mp4	movienet_tools_hsv
+tt23561236		val	24000/1001	168299	7019.471	1131	168298	our_mp4	movienet_tools_hsv
+tt2380307	Coco (2017)	train	24000/1001	151097	6302.005	1523	151096	our_mp4	movienet_tools_hsv
+tt2404181	Belle (2013)	test_imsdb	24000/1001	149376	6230.336	1218	149375	our_mp4	movienet_tools_hsv
+tt24076146		train	24000/1001	154650	6450.194	1588	154649	our_mp4	movienet_tools_hsv
+tt2473602	Get on Up (2014)	val	24000/1001	199727	8330.389	1516	199726	our_mp4	movienet_tools_hsv
+tt2488496	Star Wars: Episode VII	test_human	24000/1001	198682	8286.720	2396	198681	our_mp4	movienet_318
+tt25471950		val	24000/1001	139331	5811.285	1168	139330	our_mp4	movienet_tools_hsv
+tt2582802	Whiplash (2014)	train	24000/1001	153574	6405.483	1153	153573	our_mp4	movienet_tools_hsv
+tt26612950		test_imsdb	24/1	141919	5913.301	1018	141918	our_mp4	movienet_tools_hsv
+tt2771200	Beauty and the Beast (2017)	train	13978/583	185977	7756.874	2003	185976	our_mp4	movienet_tools_hsv
+tt2937898	A Most Violent Year (2014)	train	24000/1001	179731	7496.405	574	179730	our_mp4	movienet_tools_hsv
+tt2980516	The Theory of Everything (2014)	train	24000/1001	177551	7405.461	1385	177550	our_mp4	movienet_tools_hsv
+tt3170832	Room (2015)	test_imsdb	24000/1001	169224	7058.101	1490	169223	our_mp4	movienet_tools_hsv
+tt3183660	Fantastic Beasts and Where to Find Them (2016)	test_imsdb	24000/1001	191145	7972.338	1808	191144	our_mp4	movienet_tools_hsv
+tt3315342	Logan (2017)	train	24000/1001	197641	8243.285	2378	197640	our_mp4	movienet_tools_hsv
+tt3397884	Sicario (2015)	train	24000/1001	174551	7280.384	887	174550	our_mp4	movienet_tools_hsv
+tt3450958	War for the Planet of the Apes (2017)	train	24000/1001	201621	8409.280	1153	201620	our_mp4	movienet_tools_hsv
+tt3501632	Thor: Ragnarok (2017)	test_imsdb	24000/1001	187749	7830.698	2752	187748	our_mp4	movienet_tools_hsv
+tt3659388	The Martian (2015)	train	24000/1001	203738	8497.578	2166	203737	our_mp4	movienet_tools_hsv
+tt3704428		train	24000/1001	228756	9541.056	3400	228755	our_mp4	movienet_tools_hsv
+tt3783958	La La Land (2016)	train	13978/583	183851	7668.131	766	183850	our_mp4	movienet_tools_hsv
+tt3896198	Guardians of the Galaxy Vol. 2 (2017)	train	13978/583	195311	8146.187	2130	195310	our_mp4	movienet_tools_hsv
+tt3915174		train	24000/1001	147254	6141.728	1928	147253	our_mp4	movienet_tools_hsv
+tt4123432		train	24000/1001	205056	8552.576	1572	205055	our_mp4	movienet_tools_hsv
+tt4385888	20th Century Women (2016)	train	24000/1001	170788	7123.370	692	170787	our_mp4	movienet_tools_hsv
+tt4995540		train	24/1	190271	7927.968	1071	190270	our_mp4	movienet_tools_hsv
+tt5535276		val	24/1	188975	7873.958	301	188974	our_mp4	pyscenedetect_luma
+tt5537002	Killers of the Flower Moon	train	24000/1001	299458	12489.920	1774	299457	our_mp4	movienet_tools_hsv
+tt6166392		train	24000/1001	167204	6973.800	1459	167203	our_mp4	movienet_tools_hsv
+tt6644200	A Quiet Place (2018)	train	24000/1001	130392	5438.433	752	130391	our_mp4	movienet_tools_hsv
+tt6723592		train	24000/1001	215405	8984.235	2660	215404	our_mp4	movienet_tools_hsv
+tt7146812		train	24000/1001	147259	6141.984	1736	147258	our_mp4	movienet_tools_hsv
+tt7349662	BlacKkKlansman (2018)	train	24000/1001	193954	8089.504	1741	193953	our_mp4	movienet_tools_hsv
+tt8258502		train	24000/1001	158592	6614.608	437	158591	our_mp4	movienet_tools_hsv
+tt8589698		test_imsdb	24000/1001	143188	5972.160	1943	143187	our_mp4	movienet_tools_hsv
+tt8999762		train	24000/1001	289237	12063.593	716	289236	our_mp4	movienet_tools_hsv
+tt9362722		train	24000/1001	201536	8405.792	3692	201535	our_mp4	movienet_tools_hsv

@@ -1,0 +1,159 @@
+# Scene-by-Scene
+
+**Scene-by-Scene (SbS)** is a dataset of shot-level scene-boundary annotations for
+**460 feature films**. The labels are derived from the films' screenplays. A test subset
+of 24 films is additionally annotated by three human annotators, whose labels are
+provided both individually and reconciled by majority vote.
+
+## Data availability
+
+Because the films are protected by copyright, this release contains **annotations
+only**: no video, frames, audio, subtitles or screenplay text is redistributed. Users
+obtain the films independently, through legitimate sources and under the
+corresponding terms of use.
+
+Annotations are defined over shots, and shots over the frames of the video copy used
+when constructing the dataset. For each film we therefore also release the shot
+segmentation and the frame rate, frame count and duration of that copy, together with a
+tool to check whether a user's copy corresponds to it (see
+[Obtaining matching video](#obtaining-matching-video)).
+
+## Contents
+
+```
+labels/sbs/{imdb_id}.txt                 SbS labels, all 460 films
+labels/human/reconciled/{imdb_id}.txt    reconciled human labels, 24 test_human films
+labels/human/annotator{1,2,3}/           individual annotators, same 24 films
+labels/human/reconciled_manifest.json    reconciliation rule and per-film vote counts
+shots/{imdb_id}.txt                      shot segmentation each film's labels refer to
+splits/sbs.json                          SbS split: train / val / test (= test_human + test_imsdb) / all
+splits/sbs100.json                       SbS-100 split (see below)
+films.tsv                                per-film metadata (see below)
+tools/check_video.py                     verifies a video copy against films.tsv
+tools/detect_shots.py                    shot detectors used to produce shots/
+tools/eval_sbs.py                        evaluation script used for the reported results
+```
+
+## Splits
+
+**SbS** (`splits/sbs.json`), all 460 films:
+
+| Split | Films | Ground truth |
+|---|--:|---|
+| train | 335 | SbS |
+| val | 50 | SbS |
+| test_human | 24 | reconciled human labels |
+| test_imsdb | 51 | SbS |
+
+The two test subsets differ in the source of their ground truth and should be reported
+separately. SbS labels are also provided for the 24 `test_human` films, which allows the
+automatically derived labels to be compared directly with the human annotations.
+
+**SbS-100** (`splits/sbs100.json`) is a subset of SbS restricted to films that are also
+among MovieNet's 318 scene-annotated films, so that models can be trained on the same
+films with either MovieNet's labels or SbS labels and the effect of the labels can be
+isolated. It comprises 60 training, 15 validation and the same 24 human-annotated test
+films as `test_human`. It uses the labels in `labels/sbs/`; one validation film used in
+our experiments is not part of the released labels and is listed under `_excluded`.
+
+## Annotation format
+
+**Labels.** One line per shot, `<shot_idx> <label>`, with 0-based shot indices:
+
+- `1`: the shot is the last shot of a scene
+- `0`: the scene continues into the next shot
+- `-1`: ambiguous; occurs only in the reconciled human labels, where exactly one of the
+  three annotators placed a boundary at this shot
+
+**Shots.** One line per shot, `start end kf0 kf1 kf2`: 0-based indices of decoded
+frames, with `end` inclusive, followed by three key-frame indices. This is the
+`shot_txt` format of MovieNet. Line *i* defines shot *i* of the label files.
+
+**films.tsv.**
+
+| Column | Description |
+|---|---|
+| `imdb_id`, `title`, `split` | film identifier, title and SbS split |
+| `fps`, `nb_frames`, `duration_s` | frame rate, frame count and duration of the reference copy |
+| `n_shots`, `last_shot_end_frame` | number of shots and the last frame they cover |
+| `shot_frames` | `our_mp4`: shots index the reference copy. `movienet_copy`: shots index MovieNet's copy of the film, whose properties are not available; video columns are left empty |
+| `shot_detector` | how the shots were obtained (see [Shot segmentation](#shot-segmentation)) |
+
+## Obtaining matching video
+
+Because shots are frame ranges, any difference between a user's copy and the reference
+copy (an additional studio logo, an alternative cut, a 25 fps PAL transfer) shifts
+every shot and therefore every scene boundary. We recommend the following procedure:
+
+1. Obtain the film identified by `imdb_id` and consult its entry in `films.tsv`.
+2. Convert it to a constant frame rate if necessary. Frame *i* in `shots/` denotes the
+   *i*-th decoded frame.
+3. Run
+
+   ```bash
+   python tools/check_video.py <video_file> <imdb_id>
+   ```
+
+   This compares the frame rate, frame count and duration of the file (via `ffprobe`,
+   part of FFmpeg) with the reference copy and reports `MATCH`, `CLOSE` or `MISMATCH`.
+   Since a copy of identical length may still be offset, we additionally recommend
+   inspecting a few shot boundaries from `shots/` to confirm that they coincide with
+   cuts.
+
+## Evaluation
+
+`tools/eval_sbs.py` reproduces the evaluation protocol of the paper. Predictions are a
+directory containing one `{imdb_id}.txt` file per film, in the label format above.
+
+```bash
+pip install numpy scipy
+python tools/eval_sbs.py --pred-dir <pred_dir> --gt reconciled --split test_human
+python tools/eval_sbs.py --pred-dir <pred_dir> --gt sbs        --split test_imsdb
+# AP additionally requires per-shot scores, "{shot_idx} {probability}" per line
+python tools/eval_sbs.py --pred-dir <pred_dir> --prob-dir <prob_dir> --gt reconciled --split test_human
+```
+
+The SbS-100 test set is identical to `test_human`, so the first command also evaluates
+SbS-100.
+
+The script reports:
+
+- **mIoU**: symmetric scene-level IoU, macro-averaged over films;
+- **boundary F1**: greedy one-to-one matching of boundaries within a tolerance of
+  `--tolerance` shots (default 1);
+- **AP**: average precision pooled over all shots.
+
+Ambiguous (`-1`) shots are treated as `0` by default (`--label-mode hard`). Evaluation
+fails if a film of the selected split is missing, so that scores over a partial split
+are not reported as full-split results. The length of a film is inferred from the
+highest shot index present, so prediction files must contain one line per shot. Results
+are written to `results/`.
+
+## Shot segmentation
+
+The shot lists in `shots/` are part of the release; reproducing them is not required to
+use the dataset. `tools/detect_shots.py` documents how they were obtained. The
+`shot_detector` column of `films.tsv` records the method used for each film:
+
+- `movienet_318`: films among MovieNet's 318 scene-annotated films use MovieNet's
+  released shot segmentation, re-indexed onto the frames of the reference copy.
+- `movienet_tools_hsv`: all other films were segmented with the shot detector of
+  [movienet-tools](https://github.com/movienet/movienet-tools) at its default settings,
+  matching the definition of a shot used by MovieNet.
+- `pyscenedetect_luma`: black-and-white films. The HSV-based detector above relies on
+  hue and saturation and fails on grayscale video, returning one to three shots per film.
+  These films were instead segmented with PySceneDetect's
+  `ContentDetector(luma_only=True)` at default settings. Since this detector differs
+  from the one used for the other films, comparisons of shot statistics across films
+  should take it into account.
+
+## License
+
+The annotations and shot segmentations are released under
+[CC BY-NC 4.0](LICENSE), and the code in `tools/` under the [MIT License](LICENSE-CODE).
+The films remain the property of their respective copyright holders and are not part
+of this release.
+
+## Citation
+
+_To be added upon publication._

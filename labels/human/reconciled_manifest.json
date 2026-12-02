@@ -1,0 +1,260 @@
+{
+ "rule": "annotator -1 counts as 0; votes at the exact shot: >=2 -> 1, 1 -> -1, 0 -> 0",
+ "annotators": [
+  "annotator1",
+  "annotator2",
+  "annotator3"
+ ],
+ "total": {
+  "shots": 36319,
+  "boundary_1": 1473,
+  "ambiguous_-1": 610,
+  "votes_3": 1028,
+  "votes_2": 445,
+  "votes_1": 610,
+  "split_singles": 23,
+  "singles_next_to_boundary": 95
+ },
+ "per_film": {
+  "tt0052357": {
+   "shots": 1101,
+   "boundary_1": 45,
+   "ambiguous_-1": 16,
+   "votes_3": 36,
+   "votes_2": 9,
+   "votes_1": 16,
+   "split_singles": 2,
+   "singles_next_to_boundary": 4
+  },
+  "tt0063442": {
+   "shots": 1144,
+   "boundary_1": 31,
+   "ambiguous_-1": 23,
+   "votes_3": 21,
+   "votes_2": 10,
+   "votes_1": 23,
+   "split_singles": 2,
+   "singles_next_to_boundary": 1
+  },
+  "tt0078788": {
+   "shots": 1589,
+   "boundary_1": 47,
+   "ambiguous_-1": 27,
+   "votes_3": 30,
+   "votes_2": 17,
+   "votes_1": 27,
+   "split_singles": 1,
+   "singles_next_to_boundary": 3
+  },
+  "tt0082089": {
+   "shots": 607,
+   "boundary_1": 54,
+   "ambiguous_-1": 14,
+   "votes_3": 41,
+   "votes_2": 13,
+   "votes_1": 14,
+   "split_singles": 0,
+   "singles_next_to_boundary": 4
+  },
+  "tt0086190": {
+   "shots": 2178,
+   "boundary_1": 65,
+   "ambiguous_-1": 24,
+   "votes_3": 52,
+   "votes_2": 13,
+   "votes_1": 24,
+   "split_singles": 0,
+   "singles_next_to_boundary": 2
+  },
+  "tt0100405": {
+   "shots": 1132,
+   "boundary_1": 61,
+   "ambiguous_-1": 27,
+   "votes_3": 40,
+   "votes_2": 21,
+   "votes_1": 27,
+   "split_singles": 0,
+   "singles_next_to_boundary": 7
+  },
+  "tt0103776": {
+   "shots": 1779,
+   "boundary_1": 53,
+   "ambiguous_-1": 14,
+   "votes_3": 35,
+   "votes_2": 18,
+   "votes_1": 14,
+   "split_singles": 0,
+   "singles_next_to_boundary": 1
+  },
+  "tt0114746": {
+   "shots": 1302,
+   "boundary_1": 73,
+   "ambiguous_-1": 34,
+   "votes_3": 47,
+   "votes_2": 26,
+   "votes_1": 34,
+   "split_singles": 1,
+   "singles_next_to_boundary": 6
+  },
+  "tt0116282": {
+   "shots": 760,
+   "boundary_1": 52,
+   "ambiguous_-1": 14,
+   "votes_3": 40,
+   "votes_2": 12,
+   "votes_1": 14,
+   "split_singles": 1,
+   "singles_next_to_boundary": 5
+  },
+  "tt0117060": {
+   "shots": 1537,
+   "boundary_1": 33,
+   "ambiguous_-1": 24,
+   "votes_3": 21,
+   "votes_2": 12,
+   "votes_1": 24,
+   "split_singles": 1,
+   "singles_next_to_boundary": 4
+  },
+  "tt0119488": {
+   "shots": 1780,
+   "boundary_1": 73,
+   "ambiguous_-1": 28,
+   "votes_3": 51,
+   "votes_2": 22,
+   "votes_1": 28,
+   "split_singles": 0,
+   "singles_next_to_boundary": 5
+  },
+  "tt0120689": {
+   "shots": 2398,
+   "boundary_1": 69,
+   "ambiguous_-1": 30,
+   "votes_3": 43,
+   "votes_2": 26,
+   "votes_1": 30,
+   "split_singles": 1,
+   "singles_next_to_boundary": 5
+  },
+  "tt0190332": {
+   "shots": 1646,
+   "boundary_1": 55,
+   "ambiguous_-1": 25,
+   "votes_3": 40,
+   "votes_2": 15,
+   "votes_1": 25,
+   "split_singles": 0,
+   "singles_next_to_boundary": 7
+  },
+  "tt0253474": {
+   "shots": 1212,
+   "boundary_1": 77,
+   "ambiguous_-1": 31,
+   "votes_3": 61,
+   "votes_2": 16,
+   "votes_1": 31,
+   "split_singles": 0,
+   "singles_next_to_boundary": 2
+  },
+  "tt0319061": {
+   "shots": 1838,
+   "boundary_1": 80,
+   "ambiguous_-1": 29,
+   "votes_3": 57,
+   "votes_2": 23,
+   "votes_1": 29,
+   "split_singles": 2,
+   "singles_next_to_boundary": 7
+  },
+  "tt0361748": {
+   "shots": 1448,
+   "boundary_1": 39,
+   "ambiguous_-1": 25,
+   "votes_3": 22,
+   "votes_2": 17,
+   "votes_1": 25,
+   "split_singles": 0,
+   "singles_next_to_boundary": 2
+  },
+  "tt0379786": {
+   "shots": 2135,
+   "boundary_1": 57,
+   "ambiguous_-1": 21,
+   "votes_3": 33,
+   "votes_2": 24,
+   "votes_1": 21,
+   "split_singles": 1,
+   "singles_next_to_boundary": 2
+  },
+  "tt0443272": {
+   "shots": 919,
+   "boundary_1": 71,
+   "ambiguous_-1": 15,
+   "votes_3": 52,
+   "votes_2": 19,
+   "votes_1": 15,
+   "split_singles": 1,
+   "singles_next_to_boundary": 5
+  },
+  "tt0780571": {
+   "shots": 1365,
+   "boundary_1": 61,
+   "ambiguous_-1": 21,
+   "votes_3": 47,
+   "votes_2": 14,
+   "votes_1": 21,
+   "split_singles": 2,
+   "singles_next_to_boundary": 6
+  },
+  "tt0976051": {
+   "shots": 1288,
+   "boundary_1": 75,
+   "ambiguous_-1": 28,
+   "votes_3": 55,
+   "votes_2": 20,
+   "votes_1": 28,
+   "split_singles": 2,
+   "singles_next_to_boundary": 2
+  },
+  "tt1412386": {
+   "shots": 1488,
+   "boundary_1": 96,
+   "ambiguous_-1": 32,
+   "votes_3": 72,
+   "votes_2": 24,
+   "votes_1": 32,
+   "split_singles": 1,
+   "singles_next_to_boundary": 6
+  },
+  "tt1707386": {
+   "shots": 2549,
+   "boundary_1": 59,
+   "ambiguous_-1": 32,
+   "votes_3": 35,
+   "votes_2": 24,
+   "votes_1": 32,
+   "split_singles": 0,
+   "singles_next_to_boundary": 1
+  },
+  "tt2024544": {
+   "shots": 728,
+   "boundary_1": 76,
+   "ambiguous_-1": 24,
+   "votes_3": 51,
+   "votes_2": 25,
+   "votes_1": 24,
+   "split_singles": 3,
+   "singles_next_to_boundary": 5
+  },
+  "tt2488496": {
+   "shots": 2396,
+   "boundary_1": 71,
+   "ambiguous_-1": 52,
+   "votes_3": 46,
+   "votes_2": 25,
+   "votes_1": 52,
+   "split_singles": 2,
+   "singles_next_to_boundary": 3
+  }
+ }
+}
