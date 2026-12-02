@@ -67,23 +67,6 @@ python tools/eval_sbs.py --pred-dir preds/bassl --prob-dir probs/bassl --gt sbs 
 python tools/eval_sbs.py --pred-dir preds/bassl --prob-dir probs/bassl --gt reconciled --split test_human
 ```
 
-## Notes
-
-- **Inference.** Shot *i* is scored from the features of shots *i*−8 … *i*+8, with indices
-  clipped to the film. The last shot of a film is not scored, so prediction files have
-  one line fewer than the film has shots; the evaluator handles this, and the results
-  above were computed this way.
-- **Exactness.** On the reference key-frames, `predict.py` reproduces the predictions
-  behind the table above exactly (identical label files for all 75 test films;
-  probabilities within 4·10⁻⁶, run on CPU against the original GPU run).
-  `tools/extract_keyframes.py` uses the same decoding and resizing as the reference
-  key-frames (byte-identical output in our test). The exception is films from MovieNet,
-  whose reference key-frames are MovieNet's released JPEGs: frames decoded from video
-  match them in content but not bit for bit, so results on those films can differ
-  slightly.
-- **Threshold.** The tuned threshold is stored in `sbs_bassl.json`; `--threshold`
-  overrides it.
-
 ## Checkpoint
 
 Both files are attached to the [v1.0 release](https://github.com/ManshikaBissessur/Scene-by-Scene/releases/tag/v1.0):
