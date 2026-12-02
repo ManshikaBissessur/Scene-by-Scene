@@ -7,9 +7,13 @@ indices of our copy. They only line up with your copy if it has the same frame r
 and the same frames. This compares your file's fps, frame count and duration (ffprobe)
 with ours in films.tsv:
 
-  MATCH      same fps, frame count within 2 frames
-  CLOSE      same fps, length within 1 s -- probably the same cut with different
-             trailing frames; shot ranges should hold, but spot-check a few boundaries
+  MATCH      same fps, frame count within 2 frames of ours (either the container's
+             count or the number of frames our shot list covers -- for a few films the
+             two differ by up to ~40 frames, because container frame counts are not
+             always exact)
+  CLOSE      same fps, length within --tolerance seconds (default 2) -- probably the
+             same cut with different trailing frames; shot ranges should hold, but
+             spot-check a few boundaries
   MISMATCH   different fps or a different length: a different cut, edition or
              conversion. Shot indices will NOT line up; find another copy.
 
@@ -50,6 +54,8 @@ def main():
     ap.add_argument("--count-frames", action="store_true",
                     help="decode the whole file to count frames (slow; use when the "
                          "container does not record a frame count, e.g. mkv)")
+    ap.add_argument("--tolerance", type=float, default=2.0,
+                    help="length difference in seconds still reported as CLOSE (default 2)")
     args = ap.parse_args()
 
     rows = {r["imdb_id"]: r for r in csv.DictReader(open(args.films), delimiter="\t")}
@@ -74,13 +80,15 @@ def main():
         print("VERDICT: UNKNOWN (compare your frame count with the number above)")
         return
 
-    ref_fps, ref_nb, ref_dur = Fraction(ref["fps"]), int(ref["nb_frames"]), float(ref["duration_s"])
+    ref_fps, ref_dur = Fraction(ref["fps"]), float(ref["duration_s"])
+    ref_counts = {int(ref["nb_frames"]), int(ref["last_shot_end_frame"]) + 1}
     if fps != ref_fps:
         verdict = "MISMATCH (frame rate differs)"
-    elif nb is not None and abs(nb - ref_nb) <= 2:
+    elif nb is not None and min(abs(nb - r) for r in ref_counts) <= 2:
         verdict = "MATCH"
-    elif abs(dur - ref_dur) <= 1.0 and (nb is None or abs(nb - ref_nb) <= float(fps)):
-        verdict = "CLOSE (same fps, length within 1 s; spot-check a few shot boundaries)"
+    elif abs(dur - ref_dur) <= args.tolerance:
+        verdict = (f"CLOSE (same fps, length within {args.tolerance:g} s; "
+                   f"spot-check a few shot boundaries)")
     else:
         diff = dur - ref_dur
         verdict = f"MISMATCH (length differs by {diff:+.1f} s, {100 * diff / ref_dur:+.1f}%)"
