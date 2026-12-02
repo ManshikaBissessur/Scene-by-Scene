@@ -1,8 +1,12 @@
-# models/bassl/predict.py -- prediction from pre-extracted BaSSL features (CPU is enough).
-# Feature extraction itself runs in upstream BaSSL's own environment; see README.md.
-torch>=2.0                # any recent version; the reported predictions used 2.6.0
+# models/bassl -- feature extraction (GPU recommended) and prediction.
+# Versions as in the environment that produced the reported results (Python 3.12).
+# Install torch/torchvision first from the PyTorch index matching your CUDA, e.g.
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
 numpy
+pillow
 safetensors
+einops==0.8.1
+classy-vision==0.7.0      # BaSSL's transforms (resized_center_crop.py, to_tensor.py) register with it
+fvcore                    # classy-vision imports fvcore.common.file_io but does not declare it
 transformers==4.46.3      # trn.py builds the CRN from transformers' BERT layers; pinned to
-                          # the version that produced the reported predictions, since their
-                          # internals change between releases (>=4.36 needs trn.py's shim)
+                          # the version that produced the reported predictions

@@ -2,9 +2,8 @@
 """
 Scene-boundary prediction with the Scene-by-Scene BaSSL checkpoint.
 
-Input: per-shot BaSSL features, as written by upstream BaSSL's
-pretrain/extract_shot_repr.py with the bassl_40epoch encoder
-(<bassl>/data/movienet/features/bassl_40epoch/{imdb_id}/shot_XXXX.npy); see README.md.
+Input: per-shot BaSSL features, {imdb_id}/shot_XXXX.npy, as written by
+extract_features.py (or by BaSSL's own pretrain/extract_shot_repr.py); see README.md.
 Output: one {imdb_id}.txt per film in the label format, scored by tools/eval_sbs.py,
 and optionally per-shot probabilities for AP.
 
@@ -21,8 +20,7 @@ Inference follows the code that produced the reported results exactly:
 
     python models/bassl/predict.py \\
         --checkpoint sbs_bassl.safetensors \\
-        --features <bassl>/data/movienet/features/bassl_40epoch \\
-        --split test_human --out preds/bassl
+        --features features/bassl --split test --out preds/bassl
 """
 import argparse
 import json
