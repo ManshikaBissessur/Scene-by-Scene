@@ -62,8 +62,10 @@ our experiments is not part of the released labels and is listed under `_exclude
 
 - `1`: the shot is the last shot of a scene
 - `0`: the scene continues into the next shot
-- `-1`: ambiguous; occurs only in the reconciled human labels, where exactly one of the
-  three annotators placed a boundary at this shot
+- `-1`: ambiguous; occurs only in the human labels. In the individual annotators' files
+  it marks a shot the annotator flagged as uncertain. In the reconciled labels it marks
+  a shot at which exactly one of the three annotators placed a boundary; annotators'
+  own `-1` marks count as no boundary in the vote (see `reconciled_manifest.json`).
 
 **Shots.** One line per shot, `start end kf0 kf1 kf2`: 0-based indices of decoded
 frames, with `end` inclusive, followed by three key-frame indices. This is the
@@ -123,8 +125,8 @@ The script reports:
   `--tolerance` shots (default 1);
 - **AP**: average precision pooled over all shots.
 
-**Ambiguous shots.** In the reconciled human labels, `-1` marks a shot at which only one
-of the three annotators placed a boundary. Predictions at such shots are neither
+**Ambiguous shots.** When the ground truth contains `-1` shots (the human label sets;
+see [Annotation format](#annotation-format)), predictions at such shots are neither
 rewarded nor penalised:
 
 - in the ground truth, the shot is not a boundary (`-1` is read as `0`);
