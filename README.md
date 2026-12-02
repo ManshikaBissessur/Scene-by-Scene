@@ -30,8 +30,10 @@ splits/sbs.json                          SbS split: train / val / test (= test_h
 splits/sbs100.json                       SbS-100 split (see below)
 films.tsv                                per-film metadata (see below)
 tools/check_video.py                     verifies a video copy against films.tsv
+tools/extract_keyframes.py               decodes the three key-frames of every shot from a video
 tools/detect_shots.py                    shot detectors used to produce shots/
 tools/eval_sbs.py                        evaluation script used for the reported results
+models/                                  fine-tuned baselines (see Baselines)
 ```
 
 ## Splits
@@ -145,6 +147,38 @@ rewarded nor penalised:
 With `--label-mode soft`, `-1` is instead read as `1`, i.e. ambiguous shots count as
 ground-truth boundaries. Results are written to `results/`.
 
+## Baselines
+
+We release checkpoints of baselines fine-tuned on the SbS training split, together with
+the code to run them on the test films and reproduce the reported results.
+
+| Model | SbS protocol (75 films)<br>mIoU / F1 / AP | Human protocol (24 films)<br>mIoU / F1 / AP | Instructions |
+|---|---|---|---|
+| BaSSL | 59.4 / 59.3 / 52.0 | 64.5 / 67.8 / 65.9 | [models/bassl](models/bassl/README.md) |
+
+Every baseline consumes the films through the shot segmentation in `shots/`, so the
+same three steps apply to each; the model-specific commands are in its folder.
+
+1. **Prepare the video.** Obtain each test film, check it against the reference copy
+   ([Obtaining matching video](#obtaining-matching-video)), and decode the key-frames
+   of every shot:
+
+   ```bash
+   python tools/extract_keyframes.py <video_file> <imdb_id> --out <keyframe_dir>
+   ```
+
+   This writes `<keyframe_dir>/{imdb_id}/shot_XXXX_img_{0,1,2}.jpg`, the MovieNet
+   key-frame layout that the models read.
+2. **Run the model.** Follow the instructions in the model's folder: download its
+   checkpoint, compute its inputs from the key-frames, and run its `predict.py`. This
+   writes one `{imdb_id}.txt` per film in the label format, and optionally per-shot
+   probabilities for AP.
+3. **Evaluate** the predictions with `tools/eval_sbs.py` under both protocols, as in
+   [Evaluation](#evaluation).
+
+The decision threshold of each model was tuned on the validation split and is stored
+with its checkpoint, so the results above are reproduced without the validation films.
+
 ## Shot segmentation
 
 The shot lists in `shots/` are part of the release; reproducing them is not required to
@@ -165,8 +199,10 @@ use the dataset. `tools/detect_shots.py` documents how they were obtained. The
 
 ## License
 
-The annotations and shot segmentations are released under
-[CC BY-NC 4.0](LICENSE), and the code in `tools/` under the [MIT License](LICENSE-CODE).
+The annotations, shot segmentations and model checkpoints are released under
+[CC BY-NC 4.0](LICENSE), and the code in `tools/` and `models/` under the
+[MIT License](LICENSE-CODE), except for code adapted from the original baselines, which
+keeps its license (noted in each model's folder).
 The films remain the property of their respective copyright holders and are not part
 of this release.
 

@@ -1,0 +1,8 @@
+# models/bassl/predict.py -- prediction from pre-extracted BaSSL features (CPU is enough).
+# Feature extraction itself runs in upstream BaSSL's own environment; see README.md.
+torch>=2.0                # any recent version; the reported predictions used 2.6.0
+numpy
+safetensors
+transformers==4.46.3      # trn.py builds the CRN from transformers' BERT layers; pinned to
+                          # the version that produced the reported predictions, since their
+                          # internals change between releases (>=4.36 needs trn.py's shim)
