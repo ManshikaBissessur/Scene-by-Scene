@@ -123,11 +123,19 @@ The script reports:
   `--tolerance` shots (default 1);
 - **AP**: average precision pooled over all shots.
 
-Ambiguous (`-1`) shots are treated as `0` by default (`--label-mode hard`). Evaluation
-fails if a film of the selected split is missing, so that scores over a partial split
-are not reported as full-split results. The length of a film is inferred from the
-highest shot index present, so prediction files must contain one line per shot. Results
-are written to `results/`.
+**Ambiguous shots.** In the reconciled human labels, `-1` marks a shot at which only one
+of the three annotators placed a boundary. Predictions at such shots are neither
+rewarded nor penalised:
+
+- in the ground truth, the shot is not a boundary (`-1` is read as `0`);
+- a predicted boundary there that matches no ground-truth boundary is excluded from
+  the F1 computation rather than counted as a false positive (within the same
+  `--tolerance`);
+- for mIoU, two predicted scenes separated exactly at such a shot are merged before
+  scoring.
+
+With `--label-mode soft`, `-1` is instead read as `1`, i.e. ambiguous shots count as
+ground-truth boundaries. Results are written to `results/`.
 
 ## Shot segmentation
 
