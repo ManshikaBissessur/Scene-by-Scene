@@ -42,12 +42,18 @@ tools/eval_sbs.py                        evaluation script used for the reported
 |---|--:|---|
 | train | 335 | SbS |
 | val | 50 | SbS |
-| test_human | 24 | reconciled human labels |
-| test_imsdb | 51 | SbS |
+| test | 75 | SbS |
+| test_human | 24 of the 75 test films | additionally, reconciled human labels |
 
-The two test subsets differ in the source of their ground truth and should be reported
-separately. SbS labels are also provided for the 24 `test_human` films, which allows the
-automatically derived labels to be compared directly with the human annotations.
+`test_imsdb` lists the remaining 51 test films, which have SbS labels only.
+
+We report results under two protocols:
+
+- **SbS**: all 75 test films, scored against SbS labels;
+- **Human**: the 24 `test_human` films, scored against the reconciled human labels.
+
+Since the 24 `test_human` films carry both kinds of labels, the SbS labels themselves can
+also be compared directly with the human annotations.
 
 **SbS-100** (`splits/sbs100.json`) is a subset of SbS restricted to films that are also
 among MovieNet's 318 scene-annotated films, so that models can be trained on the same
@@ -109,14 +115,14 @@ directory containing one `{imdb_id}.txt` file per film, in the label format abov
 
 ```bash
 pip install numpy scipy
-python tools/eval_sbs.py --pred-dir <pred_dir> --gt reconciled --split test_human
-python tools/eval_sbs.py --pred-dir <pred_dir> --gt sbs        --split test_imsdb
+python tools/eval_sbs.py --pred-dir <pred_dir> --gt sbs        --split test         # SbS protocol
+python tools/eval_sbs.py --pred-dir <pred_dir> --gt reconciled --split test_human   # Human protocol
 # AP additionally requires per-shot scores, "{shot_idx} {probability}" per line
 python tools/eval_sbs.py --pred-dir <pred_dir> --prob-dir <prob_dir> --gt reconciled --split test_human
 ```
 
-The SbS-100 test set is identical to `test_human`, so the first command also evaluates
-SbS-100.
+The SbS-100 test set is identical to `test_human`, so the Human protocol command also
+evaluates SbS-100.
 
 The script reports:
 
