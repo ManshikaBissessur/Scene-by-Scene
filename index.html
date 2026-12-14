@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene-by-Scene</title>
+<meta name="description" content="Scene-by-Scene (SbS): a dataset of narrative scene boundaries for 460 feature films, derived from screenplays, and multimodal models for movie scene segmentation.">
+<meta property="og:title" content="Scene-by-Scene: A Dataset and Novel Multimodal Models for Movie Scene Segmentation">
+<meta property="og:description" content="460 films with screenplay-derived scene boundaries, a human-annotated test set, and audio-visual scene segmentation models.">
+<meta property="og:image" content="static/videos/marigold.jpg">
+<script>try{const t=localStorage.getItem("sbs-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.4/css/academicons.min.css">
+<link rel="stylesheet" href="static/css/site.css">
+<link rel="stylesheet" href="static/css/scene_examples.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='7' width='28' height='18' rx='3' fill='%231d1d1f'/><rect x='13' y='7' width='3' height='18' fill='%23E69F00'/></svg>">
+</head>
+<body>
+
+<nav class="nav" aria-label="Site">
+  <div class="nav-in">
+    <a class="brand" href="./">Scene-by-Scene</a>
+    <a class="l" href="./" aria-current="page">Overview</a>
+    <a class="l" href="examples.html">Video examples</a>
+    <a class="l" href="https://github.com/ManshikaBissessur/Scene-by-Scene"><i class="fa-brands fa-github"></i> Code</a>
+    <button class="theme" type="button"></button>
+  </div>
+</nav>
+
+<header class="hero wrap">
+  <h1>Scene-by-Scene: A Dataset and<br>Novel Multimodal Models for Movie Scene Segmentation</h1>
+  <div class="authors">
+    <span>Manshika Charvi Bissessur<sup>1</sup></span>
+    <span>Mangal Prakash<sup>2</sup></span>
+    <span>Cheng Zhang<sup>2</sup></span>
+    <span><a href="https://www.robots.ox.ac.uk/~az/">Andrew Zisserman</a><sup>1</sup></span>
+  </div>
+  <div class="affil">
+    <span><sup>1</sup>Visual Geometry Group, University of Oxford</span>
+    <span><sup>2</sup>EIT</span>
+  </div>
+  <!-- TODO: venue line, e.g. <p class="venue">CVPR 2026</p> -->
+  <div class="buttons">
+    <!-- TODO: once on arXiv, replace this span with
+         <a class="btn" href="https://arxiv.org/abs/XXXX.XXXXX"><i class="ai ai-arxiv"></i> Paper</a> -->
+    <span class="btn off" title="Coming soon"><i class="ai ai-arxiv"></i> Paper</span>
+    <a class="btn" href="https://github.com/ManshikaBissessur/Scene-by-Scene"><i class="fa-brands fa-github"></i> Code &amp; Data</a>
+  </div>
+</header>
+
+<!-- ── intro ── -->
+<section class="s" id="intro">
+  <div class="wrap narrow">
+    <p class="lead justify">Scenes are the narrative units of a film. Following Bordwell and Thompson’s <i>Film Art</i>, a scene is “a segment of a narrative film that takes place in one time and space, or that uses cross-cutting to show two or more simultaneous actions.” Scenes let film scholars study storytelling and pacing, and let video models retrieve and reason over the relevant parts of long films. Yet existing datasets are limited in scale, and the most widely used benchmark, MovieNet-SSeg, often places scene boundaries at visual changes rather than narrative ones.</p>
+    <p class="lead justify">We present <b>Scene-by-Scene (SbS)</b>, built with an automated pipeline that uses LLMs to segment screenplays into scenes and align them to the film. SbS covers 460 full-length films across a wide range of genres, with a test subset annotated independently by three people. Training on SbS gives state-of-the-art scene segmentation across six models, and adding audio, which captures continuity across visually distinct shots, improves them further. Models trained on SbS also improve downstream tasks such as long-form video understanding.</p>
+  </div>
+</section>
+
+<!-- ── contributions ── -->
+<section class="s" id="contributions">
+  <div class="wrap">
+    <h2>Contributions</h2>
+    <div class="contribs">
+      <div class="contrib">
+        <div class="ic" aria-hidden="true"><i class="fa-solid fa-file-lines"></i></div>
+        <div class="num">1</div>
+        <h3>Scenes read from the script</h3>
+        <p>A fully automatic pipeline: LLMs segment each screenplay into scenes, then align every shot of the film to the script.</p>
+      </div>
+      <div class="contrib">
+        <div class="ic" aria-hidden="true"><i class="fa-solid fa-film"></i></div>
+        <div class="num">2</div>
+        <h3>460 films, human-checked</h3>
+        <p>Scene boundaries for 460 full-length films from 1932 to 2024, with 24 test films annotated by three people to measure label quality.</p>
+      </div>
+      <div class="contrib">
+        <div class="ic" aria-hidden="true"><i class="fa-solid fa-wave-square"></i></div>
+        <div class="num">3</div>
+        <h3>Sound holds scenes together</h3>
+        <p>Contrary to previous findings, audio captures continuity across visually distinct shots. Fusing it into six architectures improves every one, reaching state-of-the-art results.</p>
+      </div>
+      <div class="contrib">
+        <div class="ic" aria-hidden="true"><i class="fa-solid fa-diagram-project"></i></div>
+        <div class="num">4</div>
+        <h3>Better long-video understanding</h3>
+        <p>Scene boundaries from models trained on SbS improve question answering over long videos and video classification.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── dataset + videos ── -->
+<section class="s" id="dataset">
+  <div class="wrap">
+    <h2>The Scene-by-Scene dataset</h2>
+    <p class="narrow center"><b>SbS</b> marks a new scene where the story moves on, not just where the picture changes. Play a clip to watch its boundaries appear in real time, compared with human annotators and MovieNet-SSeg.</p>
+    <div class="legend" aria-label="Legend" style="justify-content:center;margin:6px 0 14px">
+      <span><i class="sw gt"></i>human boundary</span>
+      <span><i class="sw ok"></i>correct</span>
+      <span><i class="sw fp"></i>extra</span>
+      <span><i class="sw fn"></i>missed</span>
+      <span><i class="sw amb"></i>annotators disagree</span>
+      <label><input type="checkbox" id="slugs"> show screenplay slugline</label>
+    </div>
+    <div class="ex-grid" data-examples="pianist,marigold,laconfidential,prettywoman"></div>
+    <p class="center" style="margin-top:16px"><a class="btn ghost" href="examples.html">All 8 video examples <i class="fa-solid fa-arrow-right"></i></a></p>
+    <div class="ds" style="margin-top:34px">
+      <div class="tiles">
+        <div class="tile"><b>460</b><span>feature films</span></div>
+        <div class="tile"><b>898 h</b><span>of video</span></div>
+        <div class="tile"><b>29.5K</b><span>scenes</span></div>
+        <div class="tile"><b>24</b><span>human-annotated test films</span></div>
+      </div>
+      <figure class="plate"><img src="static/images/stats/fig_genres.png" alt="Pie chart of film genres in the dataset" loading="lazy"></figure>
+    </div>
+
+  </div>
+</section>
+
+<!-- ── results ── -->
+<section class="s" id="results">
+  <div class="wrap">
+    <h2>Headline results</h2>
+    <p class="narrow">We train six published scene segmentation models either on MovieNet-SSeg (318 films) or on SbS (460 films), and test them all on the same 24 human-annotated films. The score is average precision (AP) for predicting scene boundaries; higher is better. <b>+A</b> adds our audio fusion to each model.</p>
+    <div class="tiles narrow" style="margin:20px auto 22px">
+      <div class="tile"><b>+4.5 to +15.8</b><span>AP from training on SbS</span></div>
+      <div class="tile"><b>+1.7 to +10.1</b><span>AP more from adding audio</span></div>
+      <div class="tile"><b>70.5</b><span>best AP (BaSSL + audio)</span></div>
+    </div>
+    <div class="tbl-wrap narrow">
+      <table class="res">
+        <thead><tr><th>Trained on</th><th>BaSSL</th><th>ShotCoL</th><th>TranS4mer</th><th>MEGA</th><th>LGSS</th><th>SceneVLM</th></tr></thead>
+        <tbody>
+          <tr><td>MovieNet-SSeg</td><td>59.7</td><td>49.3</td><td>57.4</td><td>48.8</td><td>37.6</td><td>49.4</td></tr>
+          <tr class="ours"><td>SbS</td><td>65.9</td><td>57.8</td><td>61.9</td><td>55.7</td><td>50.4</td><td>65.2</td></tr>
+          <tr class="ours"><td>SbS +A</td><td><b>70.5</b></td><td><b>61.2</b></td><td><b>70.3</b></td><td><b>60.5</b></td><td><b>60.5</b></td><td><b>66.9</b></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap narrow">Models: LGSS (Rao et al., CVPR 2020), ShotCoL (Chen et al., CVPR 2021), BaSSL (Mun et al., ACCV 2022), TranS4mer (Islam et al., CVPR 2023), MEGA (Sadoughi et al., ICCV 2023) and SceneVLM (Berman et al., 2026). Results for matched-film training, the 75-film SbS test set, F1 and mIoU are in the paper.</p>
+  </div>
+</section>
+
+<!-- ── bibtex ── -->
+<section class="s" id="bibtex">
+  <div class="wrap narrow">
+    <h2>BibTeX</h2>
+    <button class="copy" type="button" data-target="bib">Copy</button>
+    <!-- TODO: update with venue once published -->
+<pre class="bib" id="bib">@article{bissessur2026scenebyscene,
+  title   = {Scene-by-Scene: A Dataset and Novel Multimodal Models
+             for Movie Scene Segmentation},
+  author  = {Bissessur, Manshika Charvi and Prakash, Mangal and
+             Zhang, Cheng and Zisserman, Andrew},
+  year    = {2026}
+}</pre>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Annotations and models are released under <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>, and code under the MIT License. The films remain the property of their copyright holders; the short excerpts on this site are for research illustration only.</p>
+    <p>Page layout adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+  </div>
+</footer>
+
+<script src="static/js/site.js"></script>
+<script src="static/js/scene_examples.js"></script>
+</body>
+</html>

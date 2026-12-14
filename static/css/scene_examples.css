@@ -1,0 +1,61 @@
+/* Video demos: scene boundaries drawn on the clip as it plays. Ported from the
+   paper's supplementary scene_examples.html; colour tokens come from site.css. */
+
+.ex-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 500px), 1fr)); gap: 20px; }
+.ex-card { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 12px; min-width: 0; }
+.ex-card .meta { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; margin-bottom: 8px; }
+.ex-card h3 { font-size: 16px; margin: 0; }
+.ex-card .sub { font-size: 12.5px; color: var(--muted); }
+.ex-card .note { font-size: 14px; margin: 10px 0 0; color: var(--muted); }
+
+.sw { width: 4px; height: 14px; display: inline-block; border-radius: 1px; }
+.sw.gt { background: var(--gt); } .sw.ok { background: var(--ok); } .sw.fp { background: var(--fp); width: 5px; }
+.sw.fn { width: 0; border-left: 3px dashed var(--fn); }
+.sw.amb { width: 14px; background: repeating-linear-gradient(45deg, var(--amb) 0 2px, transparent 2px 5px); }
+.ex-bar { position: sticky; top: 52px; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line);
+  padding: 10px 0; margin: 0 0 18px; }
+.ex-bar label { margin-left: auto; }
+
+/* the frame: video with labels drawn on top */
+.frame { position: relative; container-type: inline-size; background: #000; border-radius: 6px; overflow: hidden; }
+.frame video { width: 100%; aspect-ratio: 854 / 464; object-fit: contain; display: block; background: #000; }
+.frame:fullscreen { display: flex; align-items: center; border-radius: 0; }
+.frame:fullscreen video { height: 100%; aspect-ratio: auto; }
+.ov { position: absolute; left: 1.6cqw; top: 1.6cqw; background: rgba(0, 0, 0, .62); color: #fff; border-radius: 6px;
+  padding: .5em .7em; font-size: clamp(10px, 2.1cqw, 22px); line-height: 1.35; pointer-events: none;
+  font-variant-numeric: tabular-nums; }
+.ov .r { display: grid; grid-template-columns: auto auto auto; column-gap: .7em; align-items: center; }
+.ov .r + .r { margin-top: .12em; }
+.ov .n { font-weight: 600; }
+.ov .sc { opacity: .9; }
+.ov .flag { font-weight: 700; font-size: .9em; padding: 0 .45em; border-radius: 3px; opacity: 0; transition: opacity .15s; white-space: nowrap; }
+.ov .flag.on { opacity: 1; }
+.ov .flag.gt { background: var(--o-gt); color: #000; }
+.ov .flag.match { background: var(--o-ok); color: #000; }
+.ov .flag.neutral, .ov .flag.amb { background: var(--o-amb); color: #000; }
+.ov .flag.fp { background: var(--o-fp); color: #000; }
+.ov .flag.fn { background: transparent; color: var(--o-fn); outline: 2px dashed var(--o-fn); outline-offset: -2px; }
+.slugov { position: absolute; right: 1.6cqw; top: 1.6cqw; max-width: 46%; background: rgba(0, 0, 0, .62); color: #fff;
+  border-radius: 6px; padding: .45em .7em; font: 600 clamp(9px, 1.7cqw, 18px)/1.35 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  pointer-events: none; }
+.slugov small { display: block; font: 400 .85em/1.3 system-ui, sans-serif; opacity: .75; }
+body:not(.show-slugs) .slugov { display: none; }
+.fs { position: absolute; right: 1.2cqw; bottom: 4.2em; background: rgba(0, 0, 0, .55); color: #fff; border: 0; border-radius: 4px;
+  font: 14px/1 system-ui; padding: 6px 8px; cursor: pointer; opacity: .75; }
+.fs:hover { opacity: 1; }
+
+/* strip under the clip: same boundaries, click or drag to seek */
+.strip { position: relative; margin-top: 8px; cursor: pointer; user-select: none; touch-action: none; }
+.strip .row { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 8px; align-items: center; }
+.strip .row + .row { margin-top: 3px; }
+.strip .lab { font-size: 12px; color: var(--muted); text-align: right; white-space: nowrap; }
+.track { position: relative; height: 14px; background: var(--band-b); border-radius: 2px; overflow: hidden; }
+.band { position: absolute; top: 0; bottom: 0; background: var(--band-a); }
+.track .amb { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(45deg, var(--amb) 0 2px, transparent 2px 5px); }
+.tick { position: absolute; top: 0; bottom: 0; width: 3px; margin-left: -1.5px; }
+.tick.gt { background: var(--gt); } .tick.match { background: var(--ok); } .tick.neutral { background: var(--ok); opacity: .5; }
+.tick.fp { background: var(--fp); width: 5px; margin-left: -2.5px; }
+.tick.fn { width: 0; border-left: 3px dashed var(--fn); }
+.ph { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--play); pointer-events: none; }
+
+@media (max-width: 520px) { .strip .row { grid-template-columns: 66px minmax(0, 1fr); } .strip .lab { font-size: 11px; } }

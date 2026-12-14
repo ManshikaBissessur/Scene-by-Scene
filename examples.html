@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scene Boundary Examples</title>
+<meta name="description" content="Video examples of scene boundaries from human annotators, MovieNet-SSeg and Scene-by-Scene, drawn on the frame as the clip plays.">
+<script>try{const t=localStorage.getItem("sbs-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="static/css/site.css">
+<link rel="stylesheet" href="static/css/scene_examples.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect x='2' y='7' width='28' height='18' rx='3' fill='%231d1d1f'/><rect x='13' y='7' width='3' height='18' fill='%23E69F00'/></svg>">
+</head>
+<body>
+
+<nav class="nav" aria-label="Site">
+  <div class="nav-in">
+    <a class="brand" href="./">Scene-by-Scene</a>
+    <a class="l" href="./">Overview</a>
+    <a class="l" href="examples.html" aria-current="page">Video examples</a>
+    <a class="l" href="https://github.com/ManshikaBissessur/Scene-by-Scene"><i class="fa-brands fa-github"></i> Code</a>
+    <button class="theme" type="button"></button>
+  </div>
+</nav>
+
+<main class="wrap" style="padding-top:28px">
+  <h1 style="font-size:30px;line-height:1.2;margin:0 0 8px">Scene boundary examples</h1>
+  <div style="max-width:80ch">
+    <p>Each clip is a short film excerpt playing with three sets of scene boundaries drawn on top: <b>Test-Human</b> (three annotators, majority vote), <b>MovieNet-SSeg</b> (the existing benchmark) and <b>SbS</b> (ours, from the screenplay).</p>
+    <p>The box in the top-left corner shows which scene each label set thinks you are in. When a label set places a boundary, its row flashes: <b>new scene ✓</b> if it agrees with the humans within one shot, <b style="color:var(--fp)">extra boundary</b> if it cuts inside a scene the humans saw as continuous, or <b style="color:var(--fn)">missed boundary</b> if it runs past a human boundary. The strip under each clip shows the same boundaries; click or drag it to jump. Turn on the screenplay slugline to see which script scene each shot was aligned to.</p>
+  </div>
+
+  <div class="legend ex-bar" aria-label="Legend">
+    <span><i class="sw gt"></i>Test-Human boundary</span>
+    <span><i class="sw ok"></i>correct (±1 shot)</span>
+    <span><i class="sw fp"></i>extra</span>
+    <span><i class="sw fn"></i>missed</span>
+    <span><i class="sw amb"></i>annotators disagree (not scored)</span>
+    <label><input type="checkbox" id="slugs"> screenplay slugline</label>
+  </div>
+
+  <div class="ex-grid" data-examples></div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>Short excerpts for research illustration only. The films remain the property of their copyright holders.</p>
+    <p>Page layout adapted from the <a href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> project page (<a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>).</p>
+  </div>
+</footer>
+
+<script src="static/js/site.js"></script>
+<script src="static/js/scene_examples.js"></script>
+</body>
+</html>
