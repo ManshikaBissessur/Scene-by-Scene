@@ -208,4 +208,11 @@ of this release.
 
 ## Citation
 
-_To be added upon publication._
+@article{bissessur2026scenebyscene,
+  title   = {Scene by Scene: A Dataset and Novel Multimodal Models
+             for Movie Scene Segmentation},
+  author  = {Bissessur, Manshika Charvi and Prakash, Mangal and
+             Zhang, Cheng and Zisserman, Andrew},
+  journal = {arXiv preprint arXiv:2612.22523},
+  year    = {2026}
+}
