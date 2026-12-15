@@ -208,7 +208,6 @@ of this release.
 
 ## Citation
 
-## Citation
 
 If you find our dataset or work useful in your research, please cite our paper:
 
